@@ -1,0 +1,54 @@
+# Architecture
+
+Sonos Volume Bridge keeps policy, protocol, native audio, integration, and application-shell concerns separate.
+
+```text
+Native audio adapter -> Synchronizer -> Sonos adapter
+        ^                    |               |
+        +---- confirmed state and effects ---+
+```
+
+## Layers
+
+The `domain` crate owns validated volume values, mappings, confirmed state, pending intent, and suppression of expected writes.
+
+The `synchronization` crate consumes normalized events and emits side effects. It depends on domain abstractions, not Tauri, networking, or operating-system APIs.
+
+The `integration` crate serializes effects, coalesces rapid volume changes through a bounded channel, and applies confirmed Sonos state back through the native adapter when two-way synchronization permits it.
+
+The `sonos` and `platform-audio` crates are adapters. The Tauri application composes them and provides configuration, the hidden Settings window, tray controls, status snapshots, and restricted frontend commands.
+
+## Runtime lifecycle
+
+Every configuration change cancels the previous runtime generation before starting a new one. The runtime:
+
+1. Resolves the selected Sonos identity using its cached local description URL or bounded SSDP discovery.
+2. Opens the selected native audio adapter.
+3. Reads the initial Sonos state.
+4. Starts a GENA callback listener on the local interface used to reach the speaker.
+5. Renews subscriptions before expiry.
+6. Uses bounded reconnect backoff and polling fallback when event delivery is unavailable or stale.
+
+Stale runtime generations cannot overwrite the state of a newer configuration.
+
+## Synchronization states
+
+- `Connecting` waits for a confirmed Sonos read.
+- `Synchronized` has current confirmed state.
+- `WaitingForSonosConfirmation` retains only the newest local desired volume.
+- `SubscriptionDegraded` and `PollingFallback` retain operation while event delivery recovers.
+- `SonosUnavailable`, `LocalAudioUnavailable`, and `UnsupportedLocalDevice` are recoverable device states.
+
+Application-originated local callbacks are suppressed so a Sonos-confirmed write does not loop back into another Sonos command. Volume changes are debounced and coalesced. Mute changes bypass the debounce.
+
+## Sonos protocol boundary
+
+Discovery uses SSDP. RenderingControl uses SOAP with `InstanceID=0` and `Channel=Master`. GENA notifications provide confirmed volume and mute events.
+
+The client accepts only bounded local HTTP device locations at private, loopback, or link-local literal addresses. Public addresses and host names supplied by discovery are rejected. The frontend has no direct filesystem or network permission.
+
+## Platform adapters
+
+The Windows adapter keeps Core Audio COM objects on a dedicated worker thread and handles default-output replacement.
+
+The macOS adapter listens for default-output, mute, and volume changes, uses channel controls when master volume is unavailable, and suppresses expected local writes with a short-lived tolerance.
