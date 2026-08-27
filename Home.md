@@ -55,9 +55,10 @@ Development is hands-on tested primarily with a Sonos Ray. Other speaker and aud
 - [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]]
 - [[Frequently asked questions|FAQ]]
 - [[Privacy and security|Privacy-and-Security]]
+- [[License and disclaimer|License-and-Disclaimer]]
 
 For a problem that is not covered here, use the [GitHub issue tracker](https://github.com/MiguelTVMS/sonos-volume-bridge/issues). Do not post raw logs, network addresses, device identifiers, or other private diagnostic data in a public issue.
 
 ## Independent project notice
 
-Sonos Volume Bridge is an independent, community-developed project. It is not affiliated with, sponsored by, endorsed by, or supported by Sonos. The project contains no Sonos source code. “Sonos” and related product names are trademarks of their respective owners and are used only to identify compatibility.
+Sonos Volume Bridge is an independent, community-developed project. It is not affiliated with, sponsored by, endorsed by, or supported by Sonos. The project contains no Sonos source code. “Sonos” and related product names are trademarks of their respective owners and are used only to identify compatibility. Read the complete [[license and disclaimer|License-and-Disclaimer]].

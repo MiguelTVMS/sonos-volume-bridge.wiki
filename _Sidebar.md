@@ -17,6 +17,7 @@
 - [[Compatibility and limitations|Compatibility-and-Limitations]]
 - [[Updating and uninstalling|Updating-and-Uninstalling]]
 - [[Privacy and security|Privacy-and-Security]]
+- [[License and disclaimer|License-and-Disclaimer]]
 - [[FAQ]]
 
 ## Contributors
