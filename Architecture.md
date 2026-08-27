@@ -16,13 +16,13 @@ The `synchronization` crate consumes normalized events and emits side effects. I
 
 The `integration` crate serializes effects, coalesces rapid volume changes through a bounded channel, and applies confirmed Sonos state back through the native adapter when two-way synchronization permits it.
 
-The `sonos` and `platform-audio` crates are adapters. The Tauri application composes them and provides configuration, the hidden Settings window, tray controls, status snapshots, and restricted frontend commands.
+The `sonos` and `platform-audio` crates are adapters. Platform audio uses Windows Core Audio, macOS Core Audio, or Ubuntu's PulseAudio-compatible `pactl` interface. The Tauri application composes them and provides configuration, the hidden Settings window, tray controls, status snapshots, and restricted frontend commands.
 
 ## Runtime lifecycle
 
 Every configuration change cancels the previous runtime generation before starting a new one. The runtime:
 
-1. Resolves the selected Sonos identity using its cached local description URL or bounded SSDP discovery.
+1. Resolves the selected Sonos identity using its cached local description URL or bounded SSDP discovery, while filtering unrelated media renderers.
 2. Opens the selected native audio adapter.
 3. Reads the initial Sonos state.
 4. Starts a GENA callback listener on the local interface used to reach the speaker.
@@ -31,13 +31,11 @@ Every configuration change cancels the previous runtime generation before starti
 
 Stale runtime generations cannot overwrite the state of a newer configuration.
 
-## Synchronization states
+## State and health layers
 
-- `Connecting` waits for a confirmed Sonos read.
-- `Synchronized` has current confirmed state.
-- `WaitingForSonosConfirmation` retains only the newest local desired volume.
-- `SubscriptionDegraded` and `PollingFallback` retain operation while event delivery recovers.
-- `SonosUnavailable`, `LocalAudioUnavailable`, and `UnsupportedLocalDevice` are recoverable device states.
+- Domain synchronization state uses `Connecting`, `Synchronized`, `WaitingForSonosConfirmation`, and `Degraded`.
+- Integration health uses `Healthy`, `SubscriptionDegraded`, and `PollingFallback`.
+- Runtime and UI status includes `Connecting`, `Synchronized`, `SonosUnavailable`, `LocalAudioUnavailable`, `UnsupportedLocalDevice`, and related states.
 
 Application-originated local callbacks are suppressed so a Sonos-confirmed write does not loop back into another Sonos command. Volume changes are debounced and coalesced. Mute changes bypass the debounce.
 
@@ -52,3 +50,5 @@ The client accepts only bounded local HTTP device locations at private, loopback
 The Windows adapter keeps Core Audio COM objects on a dedicated worker thread and handles default-output replacement.
 
 The macOS adapter listens for default-output, mute, and volume changes, uses channel controls when master volume is unavailable, and suppresses expected local writes with a short-lived tolerance.
+
+The Ubuntu adapter uses `pactl` to enumerate sinks, follow the default sink or a fixed sink, control volume and mute, and subscribe to PulseAudio-compatible changes. It supports PulseAudio and PipeWire's PulseAudio compatibility service and suppresses expected writes for a short period.

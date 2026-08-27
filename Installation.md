@@ -1,6 +1,6 @@
 # Installation
 
-This page covers the current generally available release, [v1.2.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.2.1).
+This page covers the current generally available release, [v1.3.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.3.3).
 
 Only install Sonos Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
 
@@ -31,7 +31,23 @@ Use one Windows distribution consistently when possible. If you switch distribut
 
 The direct-download macOS app is signed with Developer ID and notarized by Apple. macOS 13 or later is required.
 
-## Direct download and store editions
+## Ubuntu direct download
+
+The v1.3.3 release provides an AMD64 Debian package for 64-bit Ubuntu.
+
+1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
+2. Download the file ending in `linux-amd64.deb`.
+3. Open it with Ubuntu's software installer, or install it from a terminal:
+
+```sh
+sudo apt install ./sonos-volume-bridge-v1.3.3-linux-amd64.deb
+```
+
+4. Start **Sonos Volume Bridge** from the application menu.
+
+The package depends on `pulseaudio-utils`, which supplies `pactl`. It works with PulseAudio or PipeWire's PulseAudio compatibility service. See the [[Ubuntu guide|Ubuntu]] for audio-service and troubleshooting details.
+
+## Direct download and store editions on macOS
 
 Direct-download and store editions can be separate installations with separate application data. Before moving from a direct-download macOS edition to a Mac App Store edition, uninstall the direct-download edition. Settings are not migrated automatically, so select the speaker and audio preferences again.
 

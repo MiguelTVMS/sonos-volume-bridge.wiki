@@ -1,11 +1,12 @@
 # Sonos Volume Bridge
 
-**Docs: v1.2.1 GA**
+**Docs: v1.3.3 GA**
 
 ## User guide
 
 - [[Home]]
 - [[Installation]]
+- [[Ubuntu]]
 - [[Getting started|Getting-Started]]
 - [[Settings guide|Settings]]
   - [[Devices|Devices]]

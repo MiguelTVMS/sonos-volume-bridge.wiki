@@ -20,6 +20,16 @@ Uninstalling also removes the normal startup entry.
 
 Quit the current app, download the newest full-release archive, and replace the copy in Applications. Per-user settings normally remain outside the application bundle.
 
+## Ubuntu updates and uninstall
+
+Download the newer full-release Debian package and install it over the current version with Ubuntu's software installer or:
+
+```sh
+sudo apt install ./sonos-volume-bridge-vX.Y.Z-linux-amd64.deb
+```
+
+Remove the application through Ubuntu's software manager or package manager. Removing the package normally leaves per-user configuration in place. Delete that application data separately only when you intentionally want a clean setup.
+
 ## Switching distribution channels
 
 Direct-download and store editions can be separate applications with separate data. Before installing a Mac App Store edition, remove the direct-download edition. Settings are not migrated automatically, so select the speaker and audio preferences again.

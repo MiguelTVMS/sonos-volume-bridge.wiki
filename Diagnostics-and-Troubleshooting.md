@@ -17,6 +17,8 @@ Work through these checks in order:
 
 The runtime retries recoverable speaker, output, and network failures automatically.
 
+On Ubuntu, a missing `pactl` command or unavailable PulseAudio-compatible service appears as unavailable local audio. Follow the [[Ubuntu troubleshooting steps|Ubuntu]] before resetting Settings.
+
 ## If the speaker is found but volume does not change
 
 - Use **Test speaker volume** on the Volume page.
@@ -52,7 +54,7 @@ Use **Reset settings** only after recording the non-sensitive choices you want t
 Search the [existing issues](https://github.com/MiguelTVMS/sonos-volume-bridge/issues) before opening a new one. In a public report, include only:
 
 - The generally available app version.
-- Windows or macOS and its version.
+- Windows, macOS, or Ubuntu and its version.
 - The generic speaker model and audio-output class.
 - The expected behavior and a concise description of what happened.
 - Which troubleshooting steps passed or failed.

@@ -11,7 +11,7 @@ The app does not include advertising, analytics, or publisher telemetry. It does
 The app accesses only what it needs to discover devices, show status, remember choices, and synchronize controls:
 
 - Sonos device identity, friendly name, local address, volume, mute, and supported settings.
-- Selected Windows or macOS audio-output identity, volume, and mute.
+- Selected Windows, macOS, or Ubuntu audio-output identity, volume, and mute.
 - Application preferences such as device selection, synchronization direction, mapping, maximum volume, startup behavior, and diagnostic level.
 
 It does not intentionally collect names, email addresses, contacts, payment details, precise location, authentication credentials, or audio content.
@@ -26,7 +26,7 @@ Resetting Settings returns the configuration to defaults. Uninstall behavior dep
 
 Treat exported diagnostics and logs as private until reviewed. Do not publish raw logs, IP or MAC addresses, device IDs, computer or speaker names, local paths, crash dumps, or screenshots containing those values in a GitHub issue.
 
-For the complete policy, read the v1.2.1 [Privacy Policy](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/PRIVACY.md).
+For the complete policy, read the v1.3.3 [Privacy Policy](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/PRIVACY.md).
 
 ## Network protections
 

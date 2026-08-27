@@ -31,12 +31,13 @@ Every release candidate should verify:
 - Default and fixed output replacement.
 - Clean shutdown and restart.
 - Platform signing, installation, startup, and uninstall behavior.
+- On Ubuntu, PulseAudio and PipeWire compatibility, `pactl` availability, default and fixed sink behavior, tray visibility, and Debian package installation.
 
 Record only non-sensitive model, operating-system, firmware, and pass/fail information. Do not publish serial numbers, network addresses, raw diagnostics, or crash payloads.
 
 ## Release flow
 
-The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds platform packages, creates the annotated version tag, and publishes GitHub release assets.
+The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds Windows, macOS, and Ubuntu AMD64 packages, creates the annotated version tag, and publishes GitHub release assets. GA releases also submit the Windows Store package after GitHub publication.
 
 Release channels are:
 

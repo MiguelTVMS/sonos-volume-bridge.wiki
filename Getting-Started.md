@@ -8,7 +8,7 @@
 
 ## First setup
 
-1. Open Sonos Volume Bridge from the Windows notification area or macOS menu bar.
+1. Open Sonos Volume Bridge from the Windows or Ubuntu system tray, or the macOS menu bar.
 2. On **Devices**, choose the speaker you want to control.
 3. Under **Follow**, choose:
    - **Follow system output** to move with the computer's default output.

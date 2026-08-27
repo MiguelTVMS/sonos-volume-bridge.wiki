@@ -30,8 +30,12 @@ Polling fallback is a working recovery mode used when normal event delivery is u
 
 ## Why does Windows show SmartScreen?
 
-The v1.2.1 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
+The v1.3.3 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
+
+## What does Ubuntu require?
+
+The v1.3.3 Ubuntu AMD64 package requires PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
 
 ## Can I keep the computer source volume at 100%?
 
-Not as a separate mode in v1.2.1. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+Not as a separate mode in v1.3.3. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).

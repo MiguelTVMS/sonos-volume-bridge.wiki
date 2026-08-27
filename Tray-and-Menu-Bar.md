@@ -2,7 +2,7 @@
 
 Sonos Volume Bridge is designed to run in the background.
 
-On Windows it lives in the notification area. On macOS it lives in the menu bar and does not appear as a normal Dock application.
+On Windows and Ubuntu it lives in the system tray. On macOS it lives in the menu bar and does not appear as a normal Dock application.
 
 ## Status at a glance
 
@@ -29,3 +29,5 @@ Open [[Diagnostics|Diagnostics-and-Troubleshooting]] when the binary label is no
 Closing the Settings window hides it. Synchronization continues in the background.
 
 Choose **Quit** from the tray or menu-bar menu to stop the runtime completely.
+
+On Ubuntu, tray visibility depends on the desktop environment's app-indicator support. Synchronization can still run when a desktop hides the icon.

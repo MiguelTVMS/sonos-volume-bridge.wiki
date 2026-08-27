@@ -3,9 +3,9 @@
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]
-> This wiki documents [v1.2.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.2.1), the current generally available release. Alpha, beta, and other prerelease builds are deliberately excluded.
+> This wiki documents [v1.3.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.3.3), the current generally available release. Alpha, beta, and other prerelease builds are deliberately excluded.
 
-Sonos Volume Bridge is a small background utility for Windows and macOS. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
+Sonos Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
 
 The app communicates directly with the speaker on your local network. It does not require a cloud account, Home Assistant, or a separate remote control.
 
@@ -16,7 +16,7 @@ The app communicates directly with the speaker on your local network. It does no
 3. Open Settings and select a **Sonos speaker**.
 4. Select **Follow system output** or choose one fixed computer audio output.
 5. Set your preferred synchronization and volume behavior.
-6. Close Settings. The bridge keeps running in the Windows notification area or macOS menu bar.
+6. Close Settings. The bridge keeps running in the Windows or Ubuntu system tray, or the macOS menu bar.
 
 Your settings are saved automatically.
 
@@ -40,7 +40,7 @@ Sonos Volume Bridge does not play, stream, capture, redirect, or modify audio. I
 
 | Requirement | Details |
 | --- | --- |
-| Operating system | Windows, or macOS 13 and later |
+| Operating system | Windows; macOS 13 and later; or 64-bit Ubuntu with PulseAudio or PipeWire and `pactl` |
 | Sonos | A compatible speaker on the same local network |
 | Computer audio | An output whose volume can be changed by software |
 | Internet | Needed to download the app, but not for normal synchronization |
@@ -50,6 +50,7 @@ Development is hands-on tested primarily with a Sonos Ray. Other speaker and aud
 ## Learn more
 
 - [[Getting started|Getting-Started]]
+- [[Ubuntu guide|Ubuntu]]
 - [[Settings guide|Settings]]
 - [[Tray and menu bar|Tray-and-Menu-Bar]]
 - [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]]

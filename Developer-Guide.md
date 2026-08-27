@@ -22,6 +22,22 @@ Run the complete local verification suite with:
 pnpm run ci:all
 ```
 
+## Local environment
+
+Copy `.env.example` to `.env.development` when local validation needs environment-specific values. The repository's local scripts load that file before running pnpm and Rust commands while preserving variables already exported by the shell.
+
+Never commit `.env.development`, credentials, certificates, or private keys.
+
+## Ubuntu development
+
+For Ubuntu development, install Tauri's desktop build dependencies and `pulseaudio-utils` for the PulseAudio-compatible `pactl` interface:
+
+```sh
+sudo apt install libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev pulseaudio-utils
+```
+
+The audio adapter works with PulseAudio or PipeWire's `pipewire-pulse` service. Installed applications also require `pulseaudio-utils` at runtime.
+
 ## Repository layout
 
 | Path | Responsibility |
@@ -30,7 +46,7 @@ pnpm run ci:all
 | `crates/synchronization` | Platform-neutral state machine and side effects |
 | `crates/integration` | Coordinator, serialization, and command coalescing |
 | `crates/sonos` | SSDP, device descriptions, SOAP control, and GENA events |
-| `crates/platform-audio` | Windows Core Audio and macOS Core Audio adapters |
+| `crates/platform-audio` | Windows Core Audio, macOS Core Audio, and Ubuntu PulseAudio-compatible adapters |
 | `crates/test-support` | Local Sonos mock server and fixtures |
 | `src-tauri` | Application composition, configuration, runtime, tray, and commands |
 | `ui` | Settings interface and frontend tests |
@@ -50,11 +66,14 @@ For behavior changes:
 
 Public issues and pull requests must not contain credentials, local paths, network addresses, device identifiers, raw logs, diagnostic payloads, or other sensitive environment details.
 
-## Useful source documentation at v1.2.1
+## Useful source documentation at v1.3.3
 
-- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/architecture.md)
-- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/development.md)
-- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/state-machine.md)
-- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/sonos-local-protocol.md)
-- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/verification-matrix.md)
-- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.2.1/docs/release.md)
+- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/README.md)
+- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/architecture.md)
+- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/how-it-works.md)
+- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/development.md)
+- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/state-machine.md)
+- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/sonos-local-protocol.md)
+- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/decisions/README.md)
+- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/verification-matrix.md)
+- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/release.md)
