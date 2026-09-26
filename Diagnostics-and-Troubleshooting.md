@@ -35,7 +35,7 @@ On Ubuntu, a missing `pactl` command or unavailable PulseAudio-compatible servic
 
 ## If a Speaker control is gray
 
-Gray means the selected device did not expose that capability or the app could not read it. Reconnect the speaker and use the refresh button on the Speaker page. If it remains gray, treat the feature as unavailable for that device.
+Check whether the label says **Not supported by this speaker** or **Temporarily unavailable**. Reconnect the speaker and use **Refresh speaker settings**. Temporary failures can recover; a gray control alone does not prove the feature is unsupported.
 
 ## Technical details
 
@@ -60,3 +60,14 @@ Search the [existing issues](https://github.com/MiguelTVMS/sonos-volume-bridge/i
 - Which troubleshooting steps passed or failed.
 
 Keep raw diagnostic evidence private until a maintainer provides an approved way to share it.
+
+## If Night scheduling does not behave as expected
+
+- Confirm the selected speaker supports Night Mode and is reachable.
+- Check **Enable schedule**, the saved grid, and the computer's time zone. Draft grid changes need **Save schedule**.
+- Keep the app running. After startup, wake, or recovery, only the current expected state is applied.
+- During a selected period, manual off is blocked and external off changes are corrected. Disable scheduling before using manual off.
+- Switching speakers applies the same schedule to the new selection; it does not reset the previous speaker.
+- If notifications are missing, check **Notify when schedule starts or ends**, system notification permissions, and Focus or Do Not Disturb. Use **Save schedule** to test a notification matching the current block. Permission denial does not stop scheduling.
+
+See [[Night schedule|Night-Schedule]] for the full editing and notification rules.

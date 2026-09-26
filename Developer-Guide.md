@@ -4,9 +4,9 @@ The user guide is the wiki's primary purpose. These notes provide an entry point
 
 ## Prerequisites
 
-- Rust 1.88.0 with `rustfmt` and `clippy`.
-- Node.js 22.
-- pnpm 11.
+- Rust 1.98.1 with `rustfmt` and `clippy`.
+- Node.js 26.
+- pnpm 12.
 - Platform build tools required by Tauri.
 
 Install frontend dependencies and start the desktop app with:
@@ -66,14 +66,16 @@ For behavior changes:
 
 Public issues and pull requests must not contain credentials, local paths, network addresses, device identifiers, raw logs, diagnostic payloads, or other sensitive environment details.
 
-## Useful source documentation at v1.3.3
+## Useful source documentation at v1.4.1
 
-- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/README.md)
-- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/architecture.md)
-- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/how-it-works.md)
-- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/development.md)
-- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/state-machine.md)
-- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/sonos-local-protocol.md)
-- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/decisions/README.md)
-- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/verification-matrix.md)
-- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.3.3/docs/release.md)
+- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/README.md)
+- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/architecture.md)
+- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/how-it-works.md)
+- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/development.md)
+- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/state-machine.md)
+- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/sonos-local-protocol.md)
+- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/decisions/README.md)
+- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/verification-matrix.md)
+- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/release.md)
+
+- [Night schedule architecture decision (v1.5.0)](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.0/docs/decisions/0013-global-night-mode-schedule.md)

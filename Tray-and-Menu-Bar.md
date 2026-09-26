@@ -12,6 +12,7 @@ The menu shows:
 - The selected speaker name and cached volume when available.
 - Shortcuts to **Settings** and **Diagnostics**.
 - Supported Sonos speaker controls.
+- A checked **Night schedule** toggle directly above **Night sound**.
 - **Quit**.
 
 The icon uses a disconnected badge when setup or connectivity needs attention. Both left-click and right-click refresh the menu before it is shown.
@@ -31,3 +32,9 @@ Closing the Settings window hides it. Synchronization continues in the backgroun
 Choose **Quit** from the tray or menu-bar menu to stop the runtime completely.
 
 On Ubuntu, tray visibility depends on the desktop environment's app-indicator support. Synchronization can still run when a desktop hides the icon.
+
+## Speaker controls and scheduling
+
+Supported controls load asynchronously at startup without requiring an initial click. Slow responses do not block the interface, and results from a previously selected speaker are discarded. Speaker notifications and backup refreshes keep controls current.
+
+The **Night schedule** checkmark means recurring scheduling is enabled. Use it to toggle the saved schedule; open Settings → **Night schedule** to edit the grid. Disabling it leaves the current Night sound value unchanged and remains possible when the speaker is unavailable. While a scheduled period is active, disable the schedule before turning Night sound off manually.

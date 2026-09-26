@@ -8,7 +8,7 @@ The baseline suite is:
 pnpm run ci:all
 ```
 
-It covers Rust formatting, strict Clippy, Rust tests, frontend formatting, frontend linting, and the frontend production build.
+It covers Rust formatting, strict Clippy, Rust tests, frontend formatting, frontend linting, frontend unit tests, and the frontend production build. Browser interaction tests run separately with `pnpm --dir ui run test:ui` after installing Playwright browsers. They cover platform presentation and Night schedule interactions. The test server starts Vite directly so shutdown completes cleanly.
 
 Native adapter probes are available on their respective platforms:
 
@@ -30,6 +30,8 @@ Every release candidate should verify:
 - Event subscription, renewal, polling fallback, and recovery.
 - Default and fixed output replacement.
 - Clean shutdown and restart.
+- Night schedule saving, recurring boundaries, manual-off enforcement, speaker changes, unsupported speakers, and independence from local audio availability.
+- Native schedule notifications and permissions, sleep/wake recovery, time-zone changes, and daylight-saving transitions on each desktop.
 - Platform signing, installation, startup, and uninstall behavior.
 - On Ubuntu, PulseAudio and PipeWire compatibility, `pactl` availability, default and fixed sink behavior, tray visibility, and Debian package installation.
 
@@ -37,7 +39,7 @@ Record only non-sensitive model, operating-system, firmware, and pass/fail infor
 
 ## Release flow
 
-The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds Windows, macOS, and Ubuntu AMD64 packages, creates the annotated version tag, and publishes GitHub release assets. GA releases also submit the Windows Store package after GitHub publication.
+The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds Windows, macOS, and Ubuntu AMD64 packages, creates the annotated version tag, and publishes GitHub release assets. Microsoft Store submission is opt-in for GA releases after GitHub publication. Mac App Store package creation is also opt-in and does not submit to Apple automatically.
 
 Release channels are:
 
@@ -45,11 +47,11 @@ Release channels are:
 - **Beta** for broader testing before general availability.
 - **Alpha** for early testing.
 
-The workflow merges no branches. After a successful full release, `develop` is merged into `main` through the project process.
+The workflow merges no branches. After successful GA publication, a separate job opens an approval-required promotion PR from a release branch pinned to the validated release commit into `main`. Publication does not wait for approval. Merge that PR with a merge commit to preserve the tagged history; alpha and beta releases do not open promotion PRs.
 
 ## Wiki release policy
 
-This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. Working branches, alpha releases, beta releases, and other prerelease builds must not change the documented user baseline.
+This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. The current GA baseline remains v1.4.1. This update additionally documents the requested v1.5.0 Night schedule feature and identifies its current prerelease status; this does not change the normal GA update policy.
 
 Before a wiki update:
 

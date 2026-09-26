@@ -1,16 +1,18 @@
 # Sonos Volume Bridge
 
-**Docs: v1.3.3 GA**
+**Docs: v1.4.1 GA + v1.5.0 Night schedule**
 
 ## User guide
 
 - [[Home]]
+- [[What changed|Whats-New]]
 - [[Installation]]
 - [[Ubuntu]]
 - [[Getting started|Getting-Started]]
 - [[Settings guide|Settings]]
   - [[Devices|Devices]]
   - [[Speaker|Speaker-Settings]]
+  - [[Night schedule|Night-Schedule]]
   - [[Volume|Volume-Settings]]
   - [[General|General-Settings]]
 - [[Tray and menu bar|Tray-and-Menu-Bar]]

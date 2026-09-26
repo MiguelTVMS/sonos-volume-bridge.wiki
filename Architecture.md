@@ -20,7 +20,7 @@ The `sonos` and `platform-audio` crates are adapters. Platform audio uses Window
 
 ## Runtime lifecycle
 
-Every configuration change cancels the previous runtime generation before starting a new one. The runtime:
+Changes to the volume-runtime configuration cancel the previous runtime generation before starting a new one. The runtime:
 
 1. Resolves the selected Sonos identity using its cached local description URL or bounded SSDP discovery, while filtering unrelated media renderers.
 2. Opens the selected native audio adapter.
@@ -52,3 +52,15 @@ The Windows adapter keeps Core Audio COM objects on a dedicated worker thread an
 The macOS adapter listens for default-output, mute, and volume changes, uses channel controls when master volume is unavailable, and suppresses expected local writes with a short-lived tolerance.
 
 The Ubuntu adapter uses `pactl` to enumerate sinks, follow the default sink or a fixed sink, control volume and mute, and subscribe to PulseAudio-compatible changes. It supports PulseAudio and PipeWire's PulseAudio compatibility service and suppresses expected writes for a short period.
+
+## Live Settings and speaker capabilities
+
+Speaker-setting GENA events trigger authoritative reads even without volume or mute fields. Capability detection distinguishes explicit lack of support from temporary read failures. Runtime snapshots push volume, mute, and connection changes to Settings; periodic reads provide recovery. The frontend serializes user writes and preserves active slider gestures, while readbacks only update displayed state.
+
+## Night Mode scheduling
+
+The domain owns weekly half-hour intervals and time-zone-aware boundary calculation. Integration applies Night Mode through an abstract port, confirms changes, enforces active periods, and filters notification intent. The shell owns an independent scheduling worker, persistence, native wake events, system time preferences, and desktop notification delivery.
+
+One global schedule follows the selected speaker. The worker runs independently of local audio and volume fallback polling. Configuration changes and Night Mode commands share a write gate to prevent stale-selection writes. Wake, clock changes, and recovery reconcile current state without replaying missed boundaries. Schedule commands preserve the existing volume synchronization state machine.
+
+See the [Night Mode schedule decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.0/docs/decisions/0013-global-night-mode-schedule.md).

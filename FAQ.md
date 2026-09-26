@@ -22,7 +22,7 @@ Two-way synchronization is enabled by default. On the first confirmed connection
 
 ## Why is a Speaker control gray?
 
-The selected speaker did not expose the feature or the app could not read it. Refresh after reconnecting. If it remains gray, treat the feature as unsupported for that device.
+Read the message beside the control: **Not supported by this speaker** means support is absent; **Temporarily unavailable** means the read failed or was inconclusive. Refresh after reconnecting. An off switch or zero tone value does not mean unsupported.
 
 ## Why does Connected appear during polling fallback?
 
@@ -30,12 +30,28 @@ Polling fallback is a working recovery mode used when normal event delivery is u
 
 ## Why does Windows show SmartScreen?
 
-The v1.3.3 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
+The v1.4.1 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
 
 ## What does Ubuntu require?
 
-The v1.3.3 Ubuntu AMD64 package requires PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
+The v1.4.1 Ubuntu AMD64 package requires PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
 
 ## Can I keep the computer source volume at 100%?
 
-Not as a separate mode in v1.3.3. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+Not as a separate mode in v1.4.1. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+
+## Can Night Mode turn on automatically?
+
+Yes. Open [[Night schedule|Night-Schedule]], select weekly half-hour blocks, save, and enable the schedule. One global schedule follows the speaker selected under Devices.
+
+## Why can I not turn Night sound off?
+
+An enabled schedule keeps it on during selected periods. Disable **Night schedule** first, then turn Night sound off. Disabling scheduling alone does not change the speaker.
+
+## Why did Save schedule change Night sound with scheduling disabled?
+
+Saving explicitly applies the current block once: on inside a selected block, off outside. **Enable schedule** controls recurring operation.
+
+## Must the app stay running for the schedule?
+
+Yes. The schedule runs on the computer. Closing Settings leaves it running; quitting the app stops it. After sleep or an interruption, the app applies the current expected state without replaying missed transitions.

@@ -1,8 +1,10 @@
 # Installation
 
-This page covers the current generally available release, [v1.3.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.3.3).
+This page covers the current generally available release, [v1.4.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.4.1).
 
 Only install Sonos Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
+
+For **Night schedule**, use the [v1.5.0 downloads](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0). GitHub currently marks this version as a prerelease; the latest-full-release link still selects v1.4.1. The installation steps below apply to both versions.
 
 ## Windows direct download
 
@@ -33,14 +35,14 @@ The direct-download macOS app is signed with Developer ID and notarized by Apple
 
 ## Ubuntu direct download
 
-The v1.3.3 release provides an AMD64 Debian package for 64-bit Ubuntu.
+The v1.4.1 release provides an AMD64 Debian package for 64-bit Ubuntu.
 
 1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
 2. Download the file ending in `linux-amd64.deb`.
 3. Open it with Ubuntu's software installer, or install it from a terminal:
 
 ```sh
-sudo apt install ./sonos-volume-bridge-v1.3.3-linux-amd64.deb
+sudo apt install ./sonos-volume-bridge-v1.4.1-linux-amd64.deb
 ```
 
 4. Start **Sonos Volume Bridge** from the application menu.

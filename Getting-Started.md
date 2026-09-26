@@ -18,7 +18,7 @@
 6. Choose whether **Two-way synchronization** should be enabled.
 7. Select **Test speaker volume**. The test reads the current speaker volume and writes the same value back, so it verifies control without intentionally changing the level.
 
-Settings save automatically after a short delay.
+Ordinary settings save automatically after a short delay. For automatic quiet hours, open [[Night schedule|Night-Schedule]], select blocks, choose **Save schedule**, then enable recurring scheduling.
 
 ## Choose the synchronization direction carefully
 

@@ -1,6 +1,6 @@
 # Compatibility and limitations
 
-This page applies to the v1.3.3 generally available release. Every item under **Tracked v1.3.3 limitations** is tied to an existing GitHub issue.
+This page applies to the v1.4.1 generally available release. Every item under **Tracked v1.4.1 limitations** is tied to an existing GitHub issue.
 
 ## Compatibility baseline
 
@@ -11,7 +11,7 @@ This page applies to the v1.3.3 generally available release. Every item under **
 
 Sonos features vary by model. Speaker controls are probed at runtime and unavailable controls are shown in gray.
 
-## Tracked v1.3.3 limitations
+## Tracked v1.4.1 limitations
 
 ### Computer output volume remains part of synchronization
 
@@ -23,7 +23,7 @@ The app targets the Sonos device selected in Settings and does not automatically
 
 ## Distribution caveats
 
-- The Windows direct-download installer is unsigned, so SmartScreen may warn. This is stated in the [v1.3.3 release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.3.3).
+- The Windows direct-download installer is unsigned, so SmartScreen may warn. This is stated in the [v1.4.1 release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.4.1).
 - The released Ubuntu package is for AMD64 systems and requires a PulseAudio-compatible user audio service plus `pactl`.
 - Direct-download and store editions can keep separate settings.
 - An output without writable software volume is unsupported even if it can play audio.
@@ -32,3 +32,9 @@ The app targets the Sonos device selected in Settings and does not automatically
 ## Reporting another limitation
 
 Use the [issue tracker](https://github.com/MiguelTVMS/sonos-volume-bridge/issues) for a reproducible limitation that is not listed. Do not include serial numbers, network addresses, device identifiers, raw logs, or diagnostic payloads in a public report.
+
+## Night schedule compatibility
+
+Scheduling requires Night Mode support on the selected speaker. An unsupported or unreachable speaker pauses scheduling without erasing the grid. The schedule controls only the selected speaker and requires the computer and app to be running. Time labels follow macOS and Windows regional preferences, or GNOME clock format and `LC_TIME` on Linux. Other Linux desktop clock overrides may require a matching `LC_TIME` setting.
+
+Notification delivery follows the operating system's permissions and suppression settings. Linux desktop notification services do not expose a portable permission prompt or status. These are operating requirements; see [[Night schedule|Night-Schedule]] for details.

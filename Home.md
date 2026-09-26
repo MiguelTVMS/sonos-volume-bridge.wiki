@@ -3,7 +3,7 @@
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]
-> This wiki documents [v1.3.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.3.3), the current generally available release. Alpha, beta, and other prerelease builds are deliberately excluded.
+> This wiki documents [v1.4.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.4.1), the current generally available release. It also includes the Night schedule feature from [v1.5.0](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0), currently marked as a prerelease on GitHub.
 
 Sonos Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
 
@@ -18,7 +18,7 @@ The app communicates directly with the speaker on your local network. It does no
 5. Set your preferred synchronization and volume behavior.
 6. Close Settings. The bridge keeps running in the Windows or Ubuntu system tray, or the macOS menu bar.
 
-Your settings are saved automatically.
+Most settings are saved automatically. The Night schedule grid uses **Save schedule**.
 
 ## What it does
 
@@ -29,6 +29,7 @@ Your settings are saved automatically.
 - Caps the highest permitted Sonos volume.
 - Provides three volume-response choices: Balanced, Direct, and Scaled.
 - Exposes supported Sonos sound settings such as Night sound, Loudness, Status light, Speech enhancement, Treble, and Bass.
+- Schedules Night Mode in weekly 30-minute blocks for the selected compatible speaker, with optional desktop notifications.
 - Reconnects after temporary speaker, output, or network interruptions.
 - Shows live status and sanitized diagnostics.
 
@@ -52,6 +53,8 @@ Development is hands-on tested primarily with a Sonos Ray. Other speaker and aud
 - [[Getting started|Getting-Started]]
 - [[Ubuntu guide|Ubuntu]]
 - [[Settings guide|Settings]]
+- [[Night schedule|Night-Schedule]]
+- [[What changed|Whats-New]]
 - [[Tray and menu bar|Tray-and-Menu-Bar]]
 - [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]]
 - [[Frequently asked questions|FAQ]]

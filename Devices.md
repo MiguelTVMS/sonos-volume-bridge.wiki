@@ -6,15 +6,15 @@ The **Devices** page chooses the two endpoints kept in step.
 
 Select one discovered Sonos speaker by name. The refresh button searches the local network again.
 
-The app remembers the speaker by its stable Sonos identity rather than by an IP address. If the saved speaker is temporarily unavailable, it appears as **Previously chosen speaker (not nearby)** so the selection is not silently lost.
+The app remembers the speaker by its stable Sonos identity rather than by an IP address. If the saved speaker is temporarily unavailable, it appears as **Speaker unavailable** so the selection is not silently lost.
 
-Starting with v1.3.3, discovery accepts Sonos ZonePlayer identities and filters unrelated network media renderers from the speaker list.
+Discovery accepts Sonos ZonePlayer identities and filters unrelated network media renderers from the speaker list.
 
 ## Follow
 
 **Follow system output** is the normal choice for laptops and computers that switch between outputs. When the operating system changes its default multimedia output, the bridge detaches from the old output and follows the new one.
 
-Choose a named output when the bridge should stay attached to one device regardless of system-default changes. If that saved device is missing, Settings reports **Previously chosen output (not available)** and waits for it to return.
+Choose a named output when the bridge should stay attached to one device regardless of system-default changes. If that saved device is missing, Settings reports **Output unavailable** and waits for it to return.
 
 Only outputs whose volume can be changed by software are offered. HDMI, digital, professional, or virtual devices may expose no writable volume control and therefore may not appear.
 

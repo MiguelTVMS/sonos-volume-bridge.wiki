@@ -1,6 +1,6 @@
 # Ubuntu
 
-Sonos Volume Bridge v1.3.3 adds a released AMD64 package for 64-bit Ubuntu.
+Sonos Volume Bridge provides an AMD64 package for 64-bit Ubuntu.
 
 ## Requirements
 

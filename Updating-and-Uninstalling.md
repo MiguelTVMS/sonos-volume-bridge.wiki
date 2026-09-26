@@ -2,7 +2,7 @@
 
 ## Update only to full releases
 
-This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest). Alpha, beta, and other prerelease entries are test builds and are not covered here.
+This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest). The Night schedule guide additionally covers v1.5.0, currently marked as a prerelease; obtain it from its [release page](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0) if you need that feature.
 
 ## Windows direct-download updates
 
