@@ -1,6 +1,6 @@
 # Sonos Volume Bridge
 
-**Docs: v1.4.1 GA + v1.5.0 Night schedule**
+**Docs: v1.5.3 GA**
 
 ## User guide
 

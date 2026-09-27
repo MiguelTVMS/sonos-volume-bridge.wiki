@@ -1,21 +1,25 @@
 # What changed
 
-This update brings the wiki forward from v1.3.3 through v1.5.0.
+This wiki documents [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3), the current generally available release, whose source matches `main`.
 
 ## Night Mode scheduling
 
-A dedicated **Night schedule** page provides a weekly half-hour grid for the selected speaker, rectangular drag selection, keyboard editing, explicit Save/Cancel, a tray toggle, and optional Start/End desktop notifications. The scheduler handles wake, reconnection, and time-zone changes and keeps Night Mode on during selected periods. Read [[Night schedule|Night-Schedule]], particularly the immediate effect of **Save schedule**.
+**Night schedule** provides a weekly half-hour grid, rectangular drag selection, keyboard editing, explicit Save/Cancel, a tray toggle, and optional desktop notifications. It handles wake, reconnection, and time-zone changes and keeps Night Mode on during selected periods. Read [[Night schedule|Night-Schedule]], particularly the immediate effect of **Save schedule**.
 
-## Refreshed Settings
+Notifications follow confirmed schedule entry and exit. Saving an unchanged grid is silent. Enabling a disabled schedule during a selected period can send a start notification. The guide now explains the released behavior and exact notification labels.
 
-macOS has grouped controls and section navigation; Windows has responsive Windows 11-style cards; Linux uses system fonts and an Ubuntu accent. Sliders preserve gestures during background refreshes, preview changes, and commit on release. Volume, mute, and connection status update live. See [[Settings|Settings]].
+## Windows and Ubuntu improvements
 
-## More reliable speaker controls
+Windows has a dedicated schedule Status card and native app notification identity. Installer fixes cover Start menu shortcuts, desktop-shortcut avoidance, and notification-registration cleanup during uninstall.
 
-Tray controls preload asynchronously. Changes from Sonos and other controllers refresh Settings and the tray, with backup reads. Controls distinguish unsupported features from temporary failures, and off/zero values remain valid. Speech enhancement supports legacy and Ultra soundbar controls. See [[Speaker settings|Speaker-Settings]].
+Ubuntu has grouped Settings rows, a schedule status row, desktop notifications, and a repair for Wayland title-bar controls. Closing Settings keeps synchronization running. See [[Settings|Settings]] and [[Ubuntu|Ubuntu]].
 
-## First-launch settings and distribution
+## Downloads for each platform
 
-Ordinary settings saves no longer depend on login-item registration. Windows direct downloads remain unsigned; macOS downloads are Developer ID signed and notarized; Ubuntu has an AMD64 Debian package. Store submissions and Mac App Store packaging are opt-in release steps, so store versions may differ from GitHub.
+The release provides five clearly named downloads: Windows x64 and ARM64 installers, an Apple Silicon macOS DMG, and Ubuntu x64 and ARM64 Debian packages. The macOS DMG replaces the ZIP and supports drag-to-Applications installation. See [[Installation|Installation]].
 
-The project also has a [website](https://svb.miguel.ms/) with stable download links and separate website privacy choices, plus a published Security Policy. Developer tooling and regression coverage have been refreshed. See [[Privacy and security|Privacy-and-Security]] and [[Testing and releases|Testing-and-Releases]].
+Windows direct downloads remain unsigned. The macOS app and disk image are signed and notarized. Store publication is separate, so store versions may lag behind GitHub.
+
+## Speaker controls and volume synchronization
+
+Settings and tray controls refresh from Sonos changes, with backup reads. Controls distinguish unsupported features from temporary failures. Speech enhancement supports legacy and Ultra soundbar controls. Volume sliders preserve active gestures and apply on release. See [[Speaker settings|Speaker-Settings]] and [[Volume settings|Volume-Settings]].

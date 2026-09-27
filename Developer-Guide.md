@@ -66,16 +66,16 @@ For behavior changes:
 
 Public issues and pull requests must not contain credentials, local paths, network addresses, device identifiers, raw logs, diagnostic payloads, or other sensitive environment details.
 
-## Useful source documentation at v1.4.1
+## Useful source documentation at v1.5.3
 
-- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/README.md)
-- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/architecture.md)
-- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/how-it-works.md)
-- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/development.md)
-- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/state-machine.md)
-- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/sonos-local-protocol.md)
-- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/decisions/README.md)
-- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/verification-matrix.md)
-- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.4.1/docs/release.md)
+- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/README.md)
+- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/architecture.md)
+- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/how-it-works.md)
+- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/development.md)
+- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/state-machine.md)
+- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/sonos-local-protocol.md)
+- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/decisions/README.md)
+- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/verification-matrix.md)
+- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/release.md)
 
-- [Night schedule architecture decision (v1.5.0)](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.0/docs/decisions/0013-global-night-mode-schedule.md)
+- [Night schedule architecture decision (v1.5.3)](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/decisions/0013-global-night-mode-schedule.md)

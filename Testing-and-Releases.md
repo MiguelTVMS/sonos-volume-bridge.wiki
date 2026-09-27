@@ -39,7 +39,7 @@ Record only non-sensitive model, operating-system, firmware, and pass/fail infor
 
 ## Release flow
 
-The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds Windows, macOS, and Ubuntu AMD64 packages, creates the annotated version tag, and publishes GitHub release assets. Microsoft Store submission is opt-in for GA releases after GitHub publication. Mac App Store package creation is also opt-in and does not submit to Apple automatically.
+The Release workflow runs from `develop`, increments the single Cargo workspace version, validates that exact commit, builds Windows x64/ARM64 installers, an Apple Silicon macOS DMG, and Ubuntu x64/ARM64 Debian packages, creates the annotated version tag, and publishes GitHub release assets. Microsoft Store submission is opt-in for GA releases after GitHub publication. Mac App Store package creation is also opt-in and does not submit to Apple automatically.
 
 Release channels are:
 
@@ -51,7 +51,7 @@ The workflow merges no branches. After successful GA publication, a separate job
 
 ## Wiki release policy
 
-This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. The current GA baseline remains v1.4.1. This update additionally documents the requested v1.5.0 Night schedule feature and identifies its current prerelease status; this does not change the normal GA update policy.
+This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. The current GA baseline is v1.5.3, whose source matches `main`. All five direct-download assets are published. Store availability is separate from GitHub publication.
 
 Before a wiki update:
 

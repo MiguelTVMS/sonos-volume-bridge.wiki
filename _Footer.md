@@ -1,1 +1,1 @@
-Documentation for [Sonos Volume Bridge v1.4.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.4.1), the current generally available release. Night schedule documentation also covers [v1.5.0](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0), currently marked as a prerelease. [[License and disclaimer|License-and-Disclaimer]]
+Documentation for [Sonos Volume Bridge v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3), the current generally available release. [[License and disclaimer|License-and-Disclaimer]]

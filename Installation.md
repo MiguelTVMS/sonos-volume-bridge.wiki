@@ -1,15 +1,15 @@
 # Installation
 
-This page covers the current generally available release, [v1.4.1](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.4.1).
+This page covers the current generally available release, [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3).
 
 Only install Sonos Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
 
-For **Night schedule**, use the [v1.5.0 downloads](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0). GitHub currently marks this version as a prerelease; the latest-full-release link still selects v1.4.1. The installation steps below apply to both versions.
+**Night schedule** is included in this release. Choose the download for your operating system and processor architecture.
 
 ## Windows direct download
 
 1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download the file ending in `windows-unsigned.exe`.
+2. Download `sonos-volume-bridge-windows-x64-unsigned.exe` for an x64 (AMD64) PC, or `sonos-volume-bridge-windows-arm64-unsigned.exe` for an ARM64 PC. Check **Settings → System → About → System type** if unsure.
 3. Run the installer.
 4. Start **Sonos Volume Bridge** from the Start menu.
 
@@ -26,24 +26,26 @@ Use one Windows distribution consistently when possible. If you switch distribut
 ## macOS direct download
 
 1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download the file ending in `macos.zip`.
-3. Open the archive.
-4. Move **Sonos Volume Bridge.app** to **Applications**.
-5. Launch the app from Applications.
+2. Download `sonos-volume-bridge-macos.dmg` for an Apple Silicon Mac.
+3. Open the disk image.
+4. Drag **Sonos Volume Bridge.app** onto **Applications**.
+5. Eject the disk image and launch the app from Applications.
 
 The direct-download macOS app is signed with Developer ID and notarized by Apple. macOS 13 or later is required.
 
 ## Ubuntu direct download
 
-The v1.4.1 release provides an AMD64 Debian package for 64-bit Ubuntu.
+The release provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu. Run `dpkg --print-architecture` if unsure: `amd64` uses the x64 download, and `arm64` uses the ARM64 download.
 
 1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download the file ending in `linux-amd64.deb`.
+2. Download `sonos-volume-bridge-linux-x64.deb` or `sonos-volume-bridge-linux-arm64.deb` to match your architecture.
 3. Open it with Ubuntu's software installer, or install it from a terminal:
 
-```sh
-sudo apt install ./sonos-volume-bridge-v1.4.1-linux-amd64.deb
-```
+   ```sh
+   sudo apt install ./sonos-volume-bridge-linux-x64.deb
+   ```
+
+   Use the ARM64 filename in the command if that is your download.
 
 4. Start **Sonos Volume Bridge** from the application menu.
 

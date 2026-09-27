@@ -1,6 +1,6 @@
 # Night schedule
 
-Available in [v1.5.0](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.0).
+Available in [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3).
 
 Use **Night schedule** in Settings to turn Night Mode on automatically during selected weekly periods. It controls the same speaker feature labeled **Night sound** on the Speaker page.
 
@@ -11,13 +11,13 @@ Use **Night schedule** in Settings to turn Night Mode on automatically during se
 3. Select the half-hour blocks when Night Mode should stay on.
 4. Choose **Save schedule**. This saves the grid and applies its current block immediately.
 5. Turn on **Enable schedule** for recurring operation.
-6. Optionally choose **Notify when schedule starts or ends**.
+6. Optionally choose **Night schedule notifications**.
 
 The default is an empty grid, scheduling off, and notifications set to **Never**. One global schedule follows the selected speaker. Switching speakers applies that schedule to the new selection without changing the previous speaker. Unavailable or unsupported speakers pause scheduling and preserve the grid.
 
 ## Edit the week
 
-The grid has Monday–Sunday rows and 48 half-hour cells per day. Hover a cell to see its exact interval. Times follow the computer's time zone and regional clock format.
+The grid has Monday–Sunday rows and 48 half-hour cells per day. Hover a cell to see its exact interval. Times follow the computer's time zone and native clock preferences: macOS preferences, Windows regional time format, or GNOME clock format with an LC_TIME fallback on Linux. Reopen or focus Settings after changing clock preferences.
 
 - Click a cell or use Space to toggle it. Arrow keys move between cells.
 - Drag from an empty cell to select a rectangle across times and days. Drag from a selected cell to clear a rectangle.
@@ -49,15 +49,19 @@ The tray's checked **Night schedule** item toggles recurring scheduling. Edit th
 | Choice | Notification |
 | --- | --- |
 | Never | None; the default |
-| On Start | When a scheduled period starts |
-| On End | When a scheduled period ends |
-| Both | At both boundaries |
+| On start | When a scheduled period starts |
+| On end | When a scheduled period ends |
+| On start and end | At both boundaries |
 
 Notifications require a confirmed speaker state. Adjacent selected cells do not create repeated notifications. Startup, wake, reconnection, selection changes, manual changes, and enforcement corrections are silent.
 
-**Save schedule** also tests the matching notification direction: an on block counts as Start, and an off block counts as End. Choose **Both** to test either result. Each confirmed save can repeat the test without changing the grid.
+**Save schedule** sends a notification only when the edit makes the current time enter or leave an enabled scheduled period, after speaker confirmation and only for the selected direction. Saving while remaining inside or outside the period sends no notification. Saving with scheduling disabled is silent.
+
+Enabling a disabled schedule during a selected period applies Night Mode immediately and can send a start notification. Enabling outside a selected period, enabling an already enabled schedule, and disabling scheduling are silent. To check start notifications, choose **On start** or **On start and end**, save a block covering the current time, then enable a previously disabled schedule.
 
 Allow Sonos Volume Bridge notifications in system settings when requested. Focus, Do Not Disturb, or desktop notification settings can suppress delivery. Scheduling and volume synchronization continue even when notifications are blocked.
+
+Windows shows schedule state, the next change, notification guidance, and errors in the **Status** card. Ubuntu shows a **Schedule status** row below notifications. Successful saves do not show a confirmation message.
 
 ## Sleep, travel, and interruptions
 

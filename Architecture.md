@@ -63,4 +63,4 @@ The domain owns weekly half-hour intervals and time-zone-aware boundary calculat
 
 One global schedule follows the selected speaker. The worker runs independently of local audio and volume fallback polling. Configuration changes and Night Mode commands share a write gate to prevent stale-selection writes. Wake, clock changes, and recovery reconcile current state without replaying missed boundaries. Schedule commands preserve the existing volume synchronization state machine.
 
-See the [Night Mode schedule decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.0/docs/decisions/0013-global-night-mode-schedule.md).
+See the [Night Mode schedule decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/decisions/0013-global-night-mode-schedule.md).

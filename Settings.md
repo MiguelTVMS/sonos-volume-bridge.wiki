@@ -1,6 +1,6 @@
 # Settings guide
 
-Open Settings from the Windows or Ubuntu system tray, or the macOS menu bar. With v1.5.0 Night scheduling, the sidebar contains seven sections: Devices, Speaker, Night schedule, Volume, General, Diagnostics, and About.
+Open Settings from the Windows or Ubuntu system tray, or the macOS menu bar. The sidebar contains seven sections: Devices, Speaker, Night schedule, Volume, General, Diagnostics, and About.
 
 Most configuration changes save automatically after a short delay. Speaker sound controls are applied directly to the selected speaker. The Night schedule grid is saved explicitly with **Save schedule**; its enable switch and notification preference save immediately.
 
@@ -15,9 +15,9 @@ Most configuration changes save automatically after a short delay. Speaker sound
 | Mute speaker at zero volume | Off | Treats zero computer volume as Sonos mute |
 | Highest speaker volume | 55% | Caps the level sent to Sonos |
 | Volume feel | Balanced | Gives finer control at low volumes |
-| Enable schedule (v1.5.0) | Off | Runs the saved Night Mode schedule for the selected speaker |
+| Enable schedule | Off | Runs the saved Night Mode schedule for the selected speaker |
 | Night schedule grid | Empty | Seven days of 30-minute blocks |
-| Notify when schedule starts or ends | Never | Optional native desktop notifications |
+| Night schedule notifications | Never | Optional native desktop notifications |
 | Start at login | Off | Starts the app after sign-in |
 | Keep checking if updates are missed | On | Polls as a recovery path when events are missing |
 
@@ -37,6 +37,6 @@ Open **Diagnostics** and choose **Reset settings** to restore the defaults in th
 
 ## Platform presentation
 
-macOS uses grouped controls, colored sidebar icons, compact switches and sliders, and previous/next section navigation. Windows uses Windows 11-style cards and responsive controls, with light/dark, high-contrast, and reduced-motion support. Linux uses system fonts and an Ubuntu accent. Settings retain keyboard navigation and accessible labels.
+macOS uses grouped controls, colored sidebar icons, compact switches and sliders, and previous/next section navigation. Windows uses Windows 11-style cards and responsive controls, with light/dark, high-contrast, and reduced-motion support. Ubuntu uses grouped settings rows, a sidebar, system fonts, and light/dark styling. macOS and Ubuntu windows resize vertically while keeping their width fixed. Settings retain keyboard navigation and accessible labels.
 
 Sliders preview while dragging and apply on release, including key release for keyboard changes. Background updates preserve active edits. Volume, mute, and connection status update live, with backup reads when notifications are missed.

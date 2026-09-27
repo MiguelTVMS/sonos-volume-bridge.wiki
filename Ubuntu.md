@@ -1,6 +1,6 @@
 # Ubuntu
 
-Sonos Volume Bridge provides an AMD64 package for 64-bit Ubuntu.
+Sonos Volume Bridge provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu.
 
 ## Requirements
 
@@ -24,6 +24,14 @@ PulseAudio and PipeWire report changes through `pactl subscribe`. The bridge sup
 The app runs in the Ubuntu system tray. Closing Settings hides the window and leaves synchronization running. Choose **Quit** from the tray menu to stop the app.
 
 Desktop environments can differ in how they display tray icons. Tray visibility depends on the desktop environment's app-indicator support.
+
+## Settings and notifications
+
+Settings uses Ubuntu-style grouped rows and supports light and dark appearance. The window resizes vertically with a fixed width. The Night schedule page includes a **Schedule status** row below its notification choices.
+
+This release includes a repair for unresponsive Wayland title-bar controls after opening Settings. Closing Settings still hides the window and keeps the bridge running.
+
+Schedule notifications use the desktop notification service. Check desktop notification settings and Do Not Disturb if they do not appear; see [[Night schedule|Night-Schedule]] for which actions notify.
 
 ## If local audio is unavailable
 

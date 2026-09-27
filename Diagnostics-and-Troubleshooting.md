@@ -68,6 +68,6 @@ Keep raw diagnostic evidence private until a maintainer provides an approved way
 - Keep the app running. After startup, wake, or recovery, only the current expected state is applied.
 - During a selected period, manual off is blocked and external off changes are corrected. Disable scheduling before using manual off.
 - Switching speakers applies the same schedule to the new selection; it does not reset the previous speaker.
-- If notifications are missing, check **Notify when schedule starts or ends**, system notification permissions, and Focus or Do Not Disturb. Use **Save schedule** to test a notification matching the current block. Permission denial does not stop scheduling.
+- If notifications are missing, check **Night schedule notifications**, system notification permissions, and Focus or Do Not Disturb. Saving an unchanged grid does not test notifications. Enable a previously disabled schedule during a selected block with **On start** or **On start and end** selected to check start delivery. Permission denial does not stop scheduling.
 
 See [[Night schedule|Night-Schedule]] for the full editing and notification rules.
