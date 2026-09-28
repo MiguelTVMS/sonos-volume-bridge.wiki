@@ -1,6 +1,6 @@
 # Night schedule
 
-Included in the documented release, [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5).
+Included in the documented release, [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5).
 
 Use **Night schedule** in Settings to turn Night Mode on automatically during selected weekly periods. It controls the same speaker feature labeled **Night sound** on the Speaker page.
 
@@ -59,7 +59,7 @@ Notifications require a confirmed speaker state. Adjacent selected cells do not 
 
 Enabling a disabled schedule during a selected period applies Night Mode immediately and can send a start notification. Enabling outside a selected period, enabling an already enabled schedule, and disabling scheduling are silent. To check start notifications, choose **On start** or **On start and end**, save a block covering the current time, then enable a previously disabled schedule.
 
-Allow Sonos Volume Bridge notifications in system settings when requested. Focus, Do Not Disturb, or desktop notification settings can suppress delivery. Scheduling and volume synchronization continue even when notifications are blocked.
+Allow Speaker Volume Bridge notifications in system settings when requested. Focus, Do Not Disturb, or desktop notification settings can suppress delivery. Scheduling and volume synchronization continue even when notifications are blocked.
 
 Windows shows schedule state, the next change, notification guidance, and errors in the **Status** card. Ubuntu shows a **Schedule status** row below notifications. Successful saves do not show a confirmation message.
 

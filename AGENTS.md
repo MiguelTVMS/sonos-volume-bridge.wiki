@@ -2,7 +2,7 @@
 
 ## Purpose and audience
 
-This repository is the GitHub wiki for Sonos Volume Bridge. Its primary audience is the final user. Installation, setup, settings, normal operation, privacy, compatibility, and troubleshooting take priority over contributor documentation.
+This repository is the GitHub wiki for Speaker Volume Bridge. Its primary audience is the final user. Installation, setup, settings, normal operation, privacy, compatibility, and troubleshooting take priority over contributor documentation.
 
 Keep explanations practical, accurate, and written in plain language. Preserve exact labels from the released UI so users can find the described control.
 

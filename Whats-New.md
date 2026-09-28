@@ -1,6 +1,6 @@
 # What changed
 
-This wiki documents [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5), the current generally available release.
+This wiki documents [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5), the current generally available release.
 
 ## Volume feedback fix in v1.5.5
 

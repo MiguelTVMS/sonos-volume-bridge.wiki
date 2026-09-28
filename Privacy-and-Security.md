@@ -2,7 +2,7 @@
 
 ## Local operation
 
-Sonos Volume Bridge communicates directly with Sonos devices on the local network. Normal volume synchronization does not require an online account or an Internet connection.
+Speaker Volume Bridge communicates directly with Sonos devices on the local network. Normal volume synchronization does not require an online account or an Internet connection.
 
 The app does not include advertising, analytics, or publisher telemetry. It does not automatically upload configuration or log files.
 
@@ -26,13 +26,13 @@ Resetting Settings returns the configuration to defaults. Uninstall behavior dep
 
 Treat exported diagnostics and logs as private until reviewed. Do not publish raw logs, IP or MAC addresses, device IDs, computer or speaker names, local paths, crash dumps, or screenshots containing those values in a GitHub issue.
 
-For the complete policy, read the v1.5.5 [Privacy Policy](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/PRIVACY.md).
+For the complete policy, read the v1.5.5 [Privacy Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/PRIVACY.md).
 
 ## Network protections
 
 The Sonos client accepts only local HTTP device locations using private, loopback, or link-local literal IP addresses. Public addresses and host names from discovery responses are rejected. Protocol responses are bounded and control requests use short deadlines.
 
-Install releases only from the [official GitHub repository](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
+Install releases only from the [official GitHub repository](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest) or an official store listing.
 
 ## Schedules and desktop notifications
 
@@ -42,4 +42,4 @@ The weekly Night schedule and notification preference are stored locally. Schedu
 
 The desktop app has no publisher analytics. The separate [project website](https://svb.miguel.ms/) offers consent preferences for optional website tracking; these are separate from app settings. See the [website privacy policy](https://svb.miguel.ms/privacy.html).
 
-For a suspected vulnerability, follow the [Security Policy](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/SECURITY.md) and use private reporting rather than publishing details in an issue.
+For a suspected vulnerability, follow the [Security Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/SECURITY.md) and use private reporting rather than publishing details in an issue.

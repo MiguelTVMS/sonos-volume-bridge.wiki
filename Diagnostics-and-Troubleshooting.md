@@ -60,7 +60,7 @@ Use **Reset settings** only after recording the non-sensitive choices you want t
 
 ## Request support
 
-Search the [existing issues](https://github.com/MiguelTVMS/sonos-volume-bridge/issues) before opening a new one. In a public report, include only:
+Search the [existing issues](https://github.com/MiguelTVMS/speaker-volume-bridge/issues) before opening a new one. In a public report, include only:
 
 - The generally available app version.
 - Windows, macOS, or Ubuntu and its version.

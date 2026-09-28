@@ -1,6 +1,6 @@
 # Tray and menu bar
 
-Sonos Volume Bridge is designed to run in the background.
+Speaker Volume Bridge is designed to run in the background.
 
 On Windows and Ubuntu it lives in the system tray. On macOS it lives in the menu bar and does not appear as a normal Dock application.
 

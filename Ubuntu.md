@@ -1,6 +1,6 @@
 # Ubuntu
 
-Sonos Volume Bridge provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu.
+Speaker Volume Bridge provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu.
 
 ## Requirements
 
@@ -47,7 +47,7 @@ If either command fails:
 1. Confirm that `pulseaudio-utils` is installed.
 2. Confirm that PulseAudio or PipeWire's PulseAudio compatibility service is running for the signed-in user.
 3. Restart the audio service or sign out and back in.
-4. Reopen Sonos Volume Bridge and refresh the local outputs under **Devices**.
+4. Reopen Speaker Volume Bridge and refresh the local outputs under **Devices**.
 
 If a fixed sink was removed or renamed, select it again or return to **Follow system output**.
 

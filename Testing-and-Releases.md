@@ -13,8 +13,8 @@ It covers Rust formatting, strict Clippy, Rust tests, frontend formatting, front
 Native adapter probes are available on their respective platforms:
 
 ```sh
-cargo run -p sonos-volume-bridge-platform-audio --example windows_audio_probe
-cargo run -p sonos-volume-bridge-platform-audio --example macos_audio_probe
+cargo run -p speaker-volume-bridge-platform-audio --example windows_audio_probe
+cargo run -p speaker-volume-bridge-platform-audio --example macos_audio_probe
 ```
 
 The test-support crate provides a local RenderingControl mock server and recorded XML fixtures. Mock and unit validation does not replace physical Sonos and operating-system testing.
@@ -23,7 +23,7 @@ The test-support crate provides a local RenderingControl mock server and recorde
 
 The v1.5.5 tests cover repeated and overlapping volume/mute callbacks, expiry, tolerance, bounded history, macOS intermediate channel states, Windows callback identity, unchanged local applications, and synchronization mappings and directions. Native Windows and Ubuntu tests run on both supported architectures; macOS tests run on macOS. Simulated callback tests do not establish behavior on every physical output device.
 
-See [the released regression design](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0017-volume-feedback-suppression.md).
+See [the released regression design](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/0017-volume-feedback-suppression.md).
 
 ## Hardware acceptance
 
@@ -61,7 +61,7 @@ Normal release submission and manual retries share the **Microsoft Store Publish
 
 After submission, Store metadata must match the verified package. A combined upload may appear as **Neutral**; that label is accepted only with matching artifact/version evidence and local verification of both architectures. Submission checks are separate from certification and public availability.
 
-Follow the [released Store recovery guide](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/release.md#retry-or-debug-an-existing-microsoft-store-release) and [decision record](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0016-store-release-recovery.md).
+Follow the [released Store recovery guide](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/release.md#retry-or-debug-an-existing-microsoft-store-release) and [decision record](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/0016-store-release-recovery.md).
 
 ## Wiki release policy
 

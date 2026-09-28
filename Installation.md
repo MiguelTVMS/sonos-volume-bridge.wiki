@@ -1,17 +1,17 @@
 # Installation
 
-This page covers the current generally available release, [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5).
+This page covers the current generally available release, [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5).
 
-Only install Sonos Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
+Only install Speaker Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest) or an official store listing.
 
 **Night schedule** is included in this release. Choose the download for your operating system and processor architecture.
 
 ## Windows direct download
 
-1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download `sonos-volume-bridge-windows-x64-unsigned.exe` for an x64 (AMD64) PC, or `sonos-volume-bridge-windows-arm64-unsigned.exe` for an ARM64 PC. Check **Settings → System → About → System type** if unsure.
+1. Open the [latest full release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest).
+2. Download `speaker-volume-bridge-windows-x64-unsigned.exe` for an x64 (AMD64) PC, or `speaker-volume-bridge-windows-arm64-unsigned.exe` for an ARM64 PC. Check **Settings → System → About → System type** if unsure.
 3. Run the installer.
-4. Start **Sonos Volume Bridge** from the Start menu.
+4. Start **Speaker Volume Bridge** from the Start menu.
 
 The direct-download Windows installer is not digitally signed. Windows SmartScreen may therefore show a warning. Continue only if the file came from this project's official GitHub release page.
 
@@ -25,10 +25,10 @@ Use one Windows distribution consistently when possible. If you switch distribut
 
 ## macOS direct download
 
-1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download `sonos-volume-bridge-macos.dmg` for an Apple Silicon Mac.
+1. Open the [latest full release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest).
+2. Download `speaker-volume-bridge-macos.dmg` for an Apple Silicon Mac.
 3. Open the disk image.
-4. Drag **Sonos Volume Bridge.app** onto **Applications**.
+4. Drag **Speaker Volume Bridge.app** onto **Applications**.
 5. Eject the disk image and launch the app from Applications.
 
 The direct-download macOS app is signed with Developer ID and notarized by Apple. macOS 13 or later is required.
@@ -37,17 +37,17 @@ The direct-download macOS app is signed with Developer ID and notarized by Apple
 
 The release provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu. Run `dpkg --print-architecture` if unsure: `amd64` uses the x64 download, and `arm64` uses the ARM64 download.
 
-1. Open the [latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest).
-2. Download `sonos-volume-bridge-linux-x64.deb` or `sonos-volume-bridge-linux-arm64.deb` to match your architecture.
+1. Open the [latest full release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest).
+2. Download `speaker-volume-bridge-linux-x64.deb` or `speaker-volume-bridge-linux-arm64.deb` to match your architecture.
 3. Open it with Ubuntu's software installer, or install it from a terminal:
 
    ```sh
-   sudo apt install ./sonos-volume-bridge-linux-x64.deb
+   sudo apt install ./speaker-volume-bridge-linux-x64.deb
    ```
 
    Use the ARM64 filename in the command if that is your download.
 
-4. Start **Sonos Volume Bridge** from the application menu.
+4. Start **Speaker Volume Bridge** from the application menu.
 
 The package depends on `pulseaudio-utils`, which supplies `pactl`. It works with PulseAudio or PipeWire's PulseAudio compatibility service. See the [[Ubuntu guide|Ubuntu]] for audio-service and troubleshooting details.
 

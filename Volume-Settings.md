@@ -8,7 +8,7 @@ When enabled, confirmed Sonos volume changes can update the computer output. On 
 
 When disabled, the bridge runs computer to Sonos only. Sonos observations still confirm connection health, but they do not change the computer output. On the first successful connection, the computer state is sent to Sonos.
 
-The current treatment of computer output volume is being discussed in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+The current treatment of computer output volume is being discussed in [issue #74](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/74).
 
 ## Repeated callbacks and volume feedback
 

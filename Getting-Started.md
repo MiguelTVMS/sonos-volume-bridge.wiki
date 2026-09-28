@@ -4,11 +4,11 @@
 
 - Put the computer and Sonos speaker on the same local network.
 - Make sure the chosen computer output has software volume controls.
-- If a VPN or firewall isolates local devices, allow local-network discovery and communication for Sonos Volume Bridge.
+- If a VPN or firewall isolates local devices, allow local-network discovery and communication for Speaker Volume Bridge.
 
 ## First setup
 
-1. Open Sonos Volume Bridge from the Windows or Ubuntu system tray, or the macOS menu bar.
+1. Open Speaker Volume Bridge from the Windows or Ubuntu system tray, or the macOS menu bar.
 2. On **Devices**, choose the speaker you want to control.
 3. Under **Follow**, choose:
    - **Follow system output** to move with the computer's default output.
@@ -38,7 +38,7 @@ Closing the Settings window does not quit the app. Use **Quit** from the tray or
 
 The bridge controls the selected Sonos device. It does not automatically resolve every group or stereo-pair configuration.
 
-Create the group in the Sonos app first, then select the group coordinator in Sonos Volume Bridge. Verify the result with your own grouped, stereo-pair, or home-theater setup before relying on it. Reliable group and stereo-pair control is tracked in [issue #86](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/86).
+Create the group in the Sonos app first, then select the group coordinator in Speaker Volume Bridge. Verify the result with your own grouped, stereo-pair, or home-theater setup before relying on it. Reliable group and stereo-pair control is tracked in [issue #86](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/86).
 
 ## Next steps
 

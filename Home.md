@@ -1,17 +1,17 @@
-# Sonos Volume Bridge
+# Speaker Volume Bridge
 
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]
-> This wiki documents [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5), the current generally available release. The guide is checked against the released tag, including Night scheduling and the volume feedback fix.
+> This wiki documents [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5), the current generally available release. The guide is checked against the released tag, including Night scheduling and the volume feedback fix.
 
-Sonos Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
+Speaker Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
 
 The app communicates directly with the speaker on your local network. It does not require a cloud account, Home Assistant, or a separate remote control.
 
 ## Start here
 
-1. [[Install Sonos Volume Bridge|Installation]].
+1. [[Install Speaker Volume Bridge|Installation]].
 2. Make sure the computer and Sonos speaker are on the same local network.
 3. Open Settings and select a **Sonos speaker**.
 4. Select **Follow system output** or choose one fixed computer audio output.
@@ -35,7 +35,7 @@ Most settings are saved automatically. The Night schedule grid uses **Save sched
 
 ## What it does not do
 
-Sonos Volume Bridge does not play, stream, capture, redirect, or modify audio. It is not a replacement for the Sonos app and is not a general multi-room controller.
+Speaker Volume Bridge does not play, stream, capture, redirect, or modify audio. It is not a replacement for the Sonos app and is not a general multi-room controller.
 
 ## Requirements
 
@@ -61,8 +61,12 @@ Development is hands-on tested primarily with a Sonos Ray. Other speaker and aud
 - [[Privacy and security|Privacy-and-Security]]
 - [[License and disclaimer|License-and-Disclaimer]]
 
-For a problem that is not covered here, use the [GitHub issue tracker](https://github.com/MiguelTVMS/sonos-volume-bridge/issues). Do not post raw logs, network addresses, device identifiers, or other private diagnostic data in a public issue.
+For a problem that is not covered here, use the [GitHub issue tracker](https://github.com/MiguelTVMS/speaker-volume-bridge/issues). Do not post raw logs, network addresses, device identifiers, or other private diagnostic data in a public issue.
 
 ## Independent project notice
 
-Sonos Volume Bridge is an independent, community-developed project. It is not affiliated with, sponsored by, endorsed by, or supported by Sonos. The project contains no Sonos source code. “Sonos” and related product names are trademarks of their respective owners and are used only to identify compatibility. Read the complete [[license and disclaimer|License-and-Disclaimer]].
+Speaker Volume Bridge is an independent, community-developed project. It is not affiliated with, sponsored by, endorsed by, or supported by Sonos. The project contains no Sonos source code. “Sonos” and related product names are trademarks of their respective owners and are used only to identify compatibility. Read the complete [[license and disclaimer|License-and-Disclaimer]].
+
+## Rebrand preview
+
+Formerly Sonos Volume Bridge. These changes are staged for the next release and are not yet published. See [[Upgrading|Upgrading]] for the migration and old-app warning.

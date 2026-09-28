@@ -68,13 +68,13 @@ Public issues and pull requests must not contain credentials, local paths, netwo
 
 ## Useful source documentation at v1.5.5
 
-- [Documentation index](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/README.md)
-- [Architecture](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/architecture.md)
-- [How it works](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/how-it-works.md)
-- [Development](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/development.md)
-- [State machine](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/state-machine.md)
-- [Sonos local protocol](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/sonos-local-protocol.md)
-- [Architecture decisions](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/README.md)
-- [Verification matrix](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/verification-matrix.md)
-- [Release process](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/release.md)
-- [Night schedule architecture decision (v1.5.5)](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0013-global-night-mode-schedule.md)
+- [Documentation index](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/README.md)
+- [Architecture](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/architecture.md)
+- [How it works](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/how-it-works.md)
+- [Development](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/development.md)
+- [State machine](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/state-machine.md)
+- [Sonos local protocol](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/sonos-local-protocol.md)
+- [Architecture decisions](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/README.md)
+- [Verification matrix](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/verification-matrix.md)
+- [Release process](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/release.md)
+- [Night schedule architecture decision (v1.5.5)](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/0013-global-night-mode-schedule.md)

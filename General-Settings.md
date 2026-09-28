@@ -2,7 +2,7 @@
 
 ## Start at login
 
-Starts Sonos Volume Bridge automatically after you sign in.
+Starts Speaker Volume Bridge automatically after you sign in.
 
 Ordinary settings saves do not require login-item registration. The operating system login service is contacted only when **Start at login** changes, so a login-service failure does not block unrelated first-launch settings saves.
 

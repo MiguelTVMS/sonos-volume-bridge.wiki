@@ -2,7 +2,7 @@
 
 ## Update only to full releases
 
-This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest). v1.5.5 includes the volume feedback fix and Night scheduling. Check **About** after updating to confirm the installed version.
+This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest). v1.5.5 includes the volume feedback fix and Night scheduling. Check **About** after updating to confirm the installed version.
 
 ## Windows direct-download updates
 
@@ -12,7 +12,7 @@ The normal graphical installer keeps the desktop clear. It uses a Start menu sho
 
 ## Windows uninstall
 
-Uninstall Sonos Volume Bridge from Windows Settings or its uninstaller. The uninstaller can delete application data when that option is selected. If application data is retained, a later installation can reuse the saved configuration.
+Uninstall Speaker Volume Bridge from Windows Settings or its uninstaller. The uninstaller can delete application data when that option is selected. If application data is retained, a later installation can reuse the saved configuration.
 
 Uninstalling also removes the normal startup entry and app notification registration. In-place upgrades preserve notification registration for the installed app.
 
@@ -25,10 +25,10 @@ Quit the current app, download and open the newest full-release DMG, and drag th
 Download the newer full-release Debian package and install it over the current version with Ubuntu's software installer or:
 
 ```sh
-sudo apt install ./sonos-volume-bridge-linux-x64.deb
+sudo apt install ./speaker-volume-bridge-linux-x64.deb
 ```
 
-For ARM64, use `sonos-volume-bridge-linux-arm64.deb` instead.
+For ARM64, use `speaker-volume-bridge-linux-arm64.deb` instead.
 
 Remove the application through Ubuntu's software manager or package manager. Removing the package normally leaves per-user configuration in place. Delete that application data separately only when you intentionally want a clean setup.
 

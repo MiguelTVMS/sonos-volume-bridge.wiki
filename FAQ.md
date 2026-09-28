@@ -14,7 +14,7 @@ No. Closing Settings hides the window. Use **Quit** from the tray or menu-bar me
 
 ## Can it control several speakers?
 
-It controls one selected Sonos device. For a group, create the group in the Sonos app and select its coordinator in Volume Bridge. Reliable group and stereo-pair control is tracked in [issue #86](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/86).
+It controls one selected Sonos device. For a group, create the group in the Sonos app and select its coordinator in Volume Bridge. Reliable group and stereo-pair control is tracked in [issue #86](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/86).
 
 ## Why did my computer volume change when the app connected?
 
@@ -42,7 +42,7 @@ The v1.5.5 Ubuntu x64 (AMD64) and ARM64 packages require PulseAudio or PipeWire'
 
 ## Can I keep the computer source volume at 100%?
 
-Not as a separate mode in v1.5.5. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+Not as a separate mode in v1.5.5. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/74).
 
 ## Can Night Mode turn on automatically?
 

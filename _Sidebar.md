@@ -1,4 +1,4 @@
-# Sonos Volume Bridge
+# Speaker Volume Bridge
 
 **Docs: v1.5.5 GA**
 
@@ -31,6 +31,8 @@
 
 ## Project
 
-- [Latest full release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest)
-- [Source code](https://github.com/MiguelTVMS/sonos-volume-bridge)
-- [Issues](https://github.com/MiguelTVMS/sonos-volume-bridge/issues)
+- [Latest full release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest)
+- [Source code](https://github.com/MiguelTVMS/speaker-volume-bridge)
+- [Issues](https://github.com/MiguelTVMS/speaker-volume-bridge/issues)
+
+- [[Upgrading|Upgrading]]
