@@ -69,4 +69,4 @@ Speaker Volume Bridge is an independent, community-developed project. It is not 
 
 ## Rebrand preview
 
-Formerly Sonos Volume Bridge. These changes are staged for the next release and are not yet published. See [[Upgrading|Upgrading]] for the migration and old-app warning.
+Formerly Sonos Volume Bridge. These changes are staged for the next release and are not yet published. Release-pinned links still describe the current public version. See [[Upgrading|Upgrading]] for the migration and old-app warning.
