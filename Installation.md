@@ -1,6 +1,6 @@
 # Installation
 
-This page covers the current generally available release, [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3).
+This page covers the current generally available release, [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5).
 
 Only install Sonos Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest) or an official store listing.
 

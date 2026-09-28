@@ -3,7 +3,7 @@
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]
-> This wiki documents [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3), the current generally available release. Its source matches `main`, including Night scheduling.
+> This wiki documents [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5), the current generally available release. The guide is checked against the released tag, including Night scheduling and the volume feedback fix.
 
 Sonos Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
 

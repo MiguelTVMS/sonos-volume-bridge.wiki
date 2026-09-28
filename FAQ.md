@@ -20,6 +20,10 @@ It controls one selected Sonos device. For a group, create the group in the Sono
 
 Two-way synchronization is enabled by default. On the first confirmed connection, Sonos state is applied to the computer. Disable two-way synchronization to make the direction computer to Sonos only.
 
+## Does v1.5.5 fix volume feedback?
+
+Yes. It fixes repeated and overlapping callbacks from the app's own audio writes being treated as new user changes on macOS and Ubuntu, and skips unchanged local volume and mute writes. The fix works automatically. If volume still moves unexpectedly, follow [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]].
+
 ## Why is a Speaker control gray?
 
 Read the message beside the control: **Not supported by this speaker** means support is absent; **Temporarily unavailable** means the read failed or was inconclusive. Refresh after reconnecting. An off switch or zero tone value does not mean unsupported.
@@ -30,15 +34,15 @@ Polling fallback is a working recovery mode used when normal event delivery is u
 
 ## Why does Windows show SmartScreen?
 
-The v1.5.3 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
+The v1.5.5 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
 
 ## What does Ubuntu require?
 
-The v1.5.3 Ubuntu x64 (AMD64) and ARM64 packages require PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
+The v1.5.5 Ubuntu x64 (AMD64) and ARM64 packages require PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
 
 ## Can I keep the computer source volume at 100%?
 
-Not as a separate mode in v1.5.3. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
+Not as a separate mode in v1.5.5. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/sonos-volume-bridge/issues/74).
 
 ## Can Night Mode turn on automatically?
 

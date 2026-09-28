@@ -1,6 +1,6 @@
 # Night schedule
 
-Available in [v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3).
+Included in the documented release, [v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5).
 
 Use **Night schedule** in Settings to turn Night Mode on automatically during selected weekly periods. It controls the same speaker feature labeled **Night sound** on the Speaker page.
 

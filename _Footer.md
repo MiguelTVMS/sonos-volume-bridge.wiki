@@ -1,1 +1,1 @@
-Documentation for [Sonos Volume Bridge v1.5.3](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.3), the current generally available release. [[License and disclaimer|License-and-Disclaimer]]
+Documentation for [Sonos Volume Bridge v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5), the current generally available release. [[License and disclaimer|License-and-Disclaimer]]

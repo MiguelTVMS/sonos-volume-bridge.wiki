@@ -37,7 +37,11 @@ Stale runtime generations cannot overwrite the state of a newer configuration.
 - Integration health uses `Healthy`, `SubscriptionDegraded`, and `PollingFallback`.
 - Runtime and UI status includes `Connecting`, `Synchronized`, `SonosUnavailable`, `LocalAudioUnavailable`, `UnsupportedLocalDevice`, and related states.
 
-Application-originated local callbacks are suppressed so a Sonos-confirmed write does not loop back into another Sonos command. Volume changes are debounced and coalesced. Mute changes bypass the debounce.
+Application-originated local callbacks are suppressed so a Sonos-confirmed write does not loop back into another Sonos command. Before applying a confirmation, the shell reads local state and skips each unchanged volume or mute property. Volume changes are debounced and coalesced. Mute changes bypass the debounce.
+
+macOS and Ubuntu retain up to 64 expected local states for 500 ms per write. Matching callbacks neither consume nor extend that protection, so repeated and overlapping callbacks remain suppressed. Nonmatching changes are forwarded immediately. macOS includes intermediate per-channel averages and a volume tolerance; Ubuntu matches exact normalized states. Windows uses native callback context identity.
+
+Without native origin metadata, a real change matching a recent expected value can be indistinguishable from an echo until expiry. Very late callbacks and device-specific quantization still need hardware investigation. See [the volume feedback decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0017-volume-feedback-suppression.md).
 
 ## Sonos protocol boundary
 
@@ -63,4 +67,4 @@ The domain owns weekly half-hour intervals and time-zone-aware boundary calculat
 
 One global schedule follows the selected speaker. The worker runs independently of local audio and volume fallback polling. Configuration changes and Night Mode commands share a write gate to prevent stale-selection writes. Wake, clock changes, and recovery reconcile current state without replaying missed boundaries. Schedule commands preserve the existing volume synchronization state machine.
 
-See the [Night Mode schedule decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.3/docs/decisions/0013-global-night-mode-schedule.md).
+See the [Night Mode schedule decision](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0013-global-night-mode-schedule.md).

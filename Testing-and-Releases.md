@@ -19,6 +19,12 @@ cargo run -p sonos-volume-bridge-platform-audio --example macos_audio_probe
 
 The test-support crate provides a local RenderingControl mock server and recorded XML fixtures. Mock and unit validation does not replace physical Sonos and operating-system testing.
 
+## Volume feedback regression coverage
+
+The v1.5.5 tests cover repeated and overlapping volume/mute callbacks, expiry, tolerance, bounded history, macOS intermediate channel states, Windows callback identity, unchanged local applications, and synchronization mappings and directions. Native Windows and Ubuntu tests run on both supported architectures; macOS tests run on macOS. Simulated callback tests do not establish behavior on every physical output device.
+
+See [the released regression design](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0017-volume-feedback-suppression.md).
+
 ## Hardware acceptance
 
 Every release candidate should verify:
@@ -49,9 +55,17 @@ Release channels are:
 
 The workflow merges no branches. After successful GA publication, a separate job opens an approval-required promotion PR from a release branch pinned to the validated release commit into `main`. Publication does not wait for approval. Merge that PR with a merge commit to preserve the tagged history; alpha and beta releases do not open promotion PRs.
 
+## Microsoft Store recovery and verification
+
+Normal release submission and manual retries share the **Microsoft Store Publish** workflow. A retry validates an existing published GA tag and reuses its retained combined upload, checking the version and embedded x64 and ARM64 packages. The default dry run validates without submitting. Missing, expired, or incomplete artifacts are rejected rather than rebuilt automatically.
+
+After submission, Store metadata must match the verified package. A combined upload may appear as **Neutral**; that label is accepted only with matching artifact/version evidence and local verification of both architectures. Submission checks are separate from certification and public availability.
+
+Follow the [released Store recovery guide](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/release.md#retry-or-debug-an-existing-microsoft-store-release) and [decision record](https://github.com/MiguelTVMS/sonos-volume-bridge/blob/v1.5.5/docs/decisions/0016-store-release-recovery.md).
+
 ## Wiki release policy
 
-This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. The current GA baseline is v1.5.3, whose source matches `main`. All five direct-download assets are published. Store availability is separate from GitHub publication.
+This wiki is maintained on its single GitHub default branch, currently `master`. It is updated only after a full GA release succeeds. The current GA baseline is v1.5.5. All five direct-download assets are published. Store availability is separate from GitHub publication.
 
 Before a wiki update:
 

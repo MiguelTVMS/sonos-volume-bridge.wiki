@@ -2,7 +2,7 @@
 
 ## Update only to full releases
 
-This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest). Night scheduling is included in v1.5.3 GA.
+This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/latest). v1.5.5 includes the volume feedback fix and Night scheduling. Check **About** after updating to confirm the installed version.
 
 ## Windows direct-download updates
 
@@ -31,6 +31,10 @@ sudo apt install ./sonos-volume-bridge-linux-x64.deb
 For ARM64, use `sonos-volume-bridge-linux-arm64.deb` instead.
 
 Remove the application through Ubuntu's software manager or package manager. Removing the package normally leaves per-user configuration in place. Delete that application data separately only when you intentionally want a clean setup.
+
+## Store updates
+
+Use the store that installed the app to check for updates. GitHub publication and Store certification are separate, so a store installation may remain on an earlier version after v1.5.5 becomes available as a direct download.
 
 ## Switching distribution channels
 

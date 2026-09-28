@@ -1,6 +1,6 @@
 # Sonos Volume Bridge
 
-**Docs: v1.5.3 GA**
+**Docs: v1.5.5 GA**
 
 ## User guide
 

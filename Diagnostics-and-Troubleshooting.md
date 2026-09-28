@@ -31,7 +31,16 @@ On Ubuntu, a missing `pactl` command or unavailable PulseAudio-compatible servic
 - Confirm that **Two-way synchronization** is enabled.
 - Confirm that the local output allows software volume changes.
 - Keep fallback checking enabled in case Sonos event callbacks are blocked.
-- Remember that an explicit mute change also requires **Synchronize mute**.
+- **Two-way synchronization** also applies confirmed Sonos mute state to the computer in v1.5.5. **Synchronize mute** controls ordinary computer-to-Sonos mute commands.
+
+## If volume keeps changing after an adjustment
+
+1. Check the installed version under **About**. Update older installations to v1.5.5, which fixes feedback from repeated audio callbacks.
+2. Confirm the selected computer output and review **Two-way synchronization**, **Volume feel**, and **Highest speaker volume**. A Sonos-confirmed computer-volume adjustment is expected in two-way mode.
+3. Retest with one volume controller at a time and note whether the movement follows a keyboard adjustment, a Sonos adjustment, or an output switch.
+4. If the problem persists, record the operating system, generic output type, mapping choice, synchronization direction, and reproduction steps for a support report. Keep raw diagnostics private.
+
+The fix handles repeated callbacks; it does not change the selected mapping or turn off two-way synchronization.
 
 ## If a Speaker control is gray
 
