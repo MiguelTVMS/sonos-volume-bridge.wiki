@@ -1,5 +1,11 @@
 # Upgrading to Speaker Volume Bridge
 
+> [!WARNING]
+> Quit and remove **Sonos Volume Bridge** before using the renamed app. Running
+> both can cause conflicting volume and Night Mode changes. Use the
+> [[complete removal guide|Removing-the-Old-App]] for login-item cleanup,
+> uninstalling, and an optional clean settings reset.
+
 **Speaker Volume Bridge was previously named Sonos Volume Bridge.** This guide applies to [v1.6.2](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2), the current generally available release.
 
 The app name, icon, executable, and download filenames have changed. The abbreviation **SVB**, [project website](https://svb.miguel.ms/), existing Store products, and Sonos compatibility remain the same. Sonos is still the only supported speaker integration. Speaker Volume Bridge is independently developed and is not affiliated with or endorsed by Sonos.

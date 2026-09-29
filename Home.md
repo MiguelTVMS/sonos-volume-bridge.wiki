@@ -1,5 +1,11 @@
 # Speaker Volume Bridge
 
+> [!WARNING]
+> **Upgrading from Sonos Volume Bridge? Quit and remove the old app first.**
+> Running both apps can cause conflicting volume and Night Mode changes. Follow
+> the [[complete old-app removal guide|Removing-the-Old-App]], including login
+> items and optional settings cleanup, before using Speaker Volume Bridge.
+
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]

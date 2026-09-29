@@ -8,6 +8,7 @@
 - [[What changed|Whats-New]]
 - [[Installation]]
 - [[Upgrading from the old app|Upgrading]]
+- [[Fully removing the old app|Removing-the-Old-App]]
 - [[Ubuntu]]
 - [[Getting started|Getting-Started]]
 - [[Settings guide|Settings]]

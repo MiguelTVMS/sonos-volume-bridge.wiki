@@ -1,5 +1,9 @@
 # Updating and uninstalling
 
+For a complete removal of the former **Sonos Volume Bridge** app, including
+startup entries and optional saved-data cleanup, follow
+[[Fully removing the old app|Removing-the-Old-App]].
+
 ## Update only to full releases
 
 This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest). v1.6.2 includes the rebrand, Windows upgrade fix, volume feedback protection, and Night scheduling. Check **About** after updating to confirm the installed version.

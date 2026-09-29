@@ -2,6 +2,15 @@
 
 Start on the **Diagnostics** page. It shows the connection label, selected speaker, speaker volume, speaker input format when available, selected computer output, output volume, mute state, speaker-search result, and **Legacy app check**.
 
+## If disabling Start at login reports Operation not permitted on macOS
+
+Open **System Settings > General > Login Items & Extensions** and remove the
+bridge's entry from **Open at Login**, then retry the app's switch. After an
+upgrade, check for both **Sonos Volume Bridge** and **Speaker Volume Bridge**.
+If you want to start over, follow [[Fully removing the old app|Removing-the-Old-App]]
+for the complete uninstall and optional settings reset. Deleting shared settings
+also resets the renamed app's preferences.
+
 ## If Settings says Sonos Volume Bridge is still running
 
 The old app was detected, so Speaker Volume Bridge pauses synchronization, speaker writes, and scheduled Night Mode changes. Closing the old Settings window is not enough: choose **Quit** from the old app's menu bar or system tray, then select **Check again** in the warning. Automatic checks also run every five seconds and when Settings gains focus.
