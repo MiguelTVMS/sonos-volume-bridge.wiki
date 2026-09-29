@@ -1,6 +1,6 @@
 # License and disclaimer
 
-This page applies to Speaker Volume Bridge v1.5.5, the current generally available release. It summarizes the project's license and relationship with Sonos. If this summary conflicts with the license text, the license text controls.
+This page applies to Speaker Volume Bridge v1.6.2, the current generally available release. It summarizes the project's license and relationship with Sonos. If this summary conflicts with the license text, the license text controls.
 
 ## Software license
 
@@ -10,7 +10,7 @@ Copyright (c) 2026 João Miguel Tabosa Vaz Marques Silva
 
 The MIT License permits use, copying, modification, merging, publication, distribution, sublicensing, and sale of copies, provided that the copyright and permission notices are included in copies or substantial portions of the software.
 
-Read the complete [MIT License for v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/LICENSE).
+Read the complete [MIT License for v1.6.2](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/LICENSE).
 
 ## Warranty and liability
 
@@ -40,4 +40,4 @@ Before reporting a problem, read [[Compatibility and limitations|Compatibility-a
 
 - [[Privacy and security|Privacy-and-Security]]
 - [Source code](https://github.com/MiguelTVMS/speaker-volume-bridge)
-- [v1.5.5 release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5)
+- [v1.6.2 release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2)

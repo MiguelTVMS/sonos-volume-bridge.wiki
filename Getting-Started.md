@@ -2,6 +2,7 @@
 
 ## Before you begin
 
+- If upgrading from Sonos Volume Bridge, quit the old app and follow [[Upgrading|Upgrading]] first. A detected old app pauses synchronization and scheduled speaker changes.
 - Put the computer and Sonos speaker on the same local network.
 - Make sure the chosen computer output has software volume controls.
 - If a VPN or firewall isolates local devices, allow local-network discovery and communication for Speaker Volume Bridge.

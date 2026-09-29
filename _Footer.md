@@ -1,1 +1,1 @@
-Rebrand documentation preview for Speaker Volume Bridge. The public release remains [Sonos Volume Bridge v1.5.5](https://github.com/MiguelTVMS/sonos-volume-bridge/releases/tag/v1.5.5) until the next release is approved. [[License and disclaimer|License-and-Disclaimer]]
+Speaker Volume Bridge, formerly Sonos Volume Bridge. Documentation for [v1.6.2 GA](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2). [[Upgrade guide|Upgrading]] · [[License and disclaimer|License-and-Disclaimer]]

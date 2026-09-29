@@ -2,11 +2,15 @@
 
 ## Update only to full releases
 
-This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest). v1.5.5 includes the volume feedback fix and Night scheduling. Check **About** after updating to confirm the installed version.
+This wiki follows generally available releases only. For normal use, install the version returned by the [latest full release link](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest). v1.6.2 includes the rebrand, Windows upgrade fix, volume feedback protection, and Night scheduling. Check **About** after updating to confirm the installed version.
+
+If your installed app is still called **Sonos Volume Bridge**, start with [[Upgrading to Speaker Volume Bridge|Upgrading]]. Quit it from its menu bar or system tray before installing the renamed app.
 
 ## Windows direct-download updates
 
 Download and run the newer full-release installer. A newer version is installed in place and preserves application data and shortcuts.
+
+The v1.6.2 installer moves the former default **Sonos Volume Bridge** installation folder to **Speaker Volume Bridge**. It preserves custom locations and refuses to merge with an existing destination. Quit the installed app before retrying a blocked folder move.
 
 The normal graphical installer keeps the desktop clear. It uses a Start menu shortcut and does not offer a desktop shortcut by default.
 
@@ -18,7 +22,7 @@ Uninstalling also removes the normal startup entry and app notification registra
 
 ## macOS direct-download updates
 
-Quit the current app, download and open the newest full-release DMG, and drag the app into Applications to replace the existing copy. Eject the disk image afterward. Per-user settings normally remain outside the application bundle.
+Quit the current app, download and open the newest full-release DMG, and drag **Speaker Volume Bridge.app** into Applications. Replace an existing copy with that name. When upgrading from **Sonos Volume Bridge.app**, remove the old bundle separately because its name differs. Keep application data and settings, eject the disk image, and check **Start at login** after launching the renamed app.
 
 ## Ubuntu updates and uninstall
 
@@ -30,11 +34,13 @@ sudo apt install ./speaker-volume-bridge-linux-x64.deb
 
 For ARM64, use `speaker-volume-bridge-linux-arm64.deb` instead.
 
+The renamed `speaker-volume-bridge` package replaces `sonos-volume-bridge` and keeps the old shell command as a compatibility link. Check for manually created duplicate startup entries after the change.
+
 Remove the application through Ubuntu's software manager or package manager. Removing the package normally leaves per-user configuration in place. Delete that application data separately only when you intentionally want a clean setup.
 
 ## Store updates
 
-Use the store that installed the app to check for updates. GitHub publication and Store certification are separate, so a store installation may remain on an earlier version after v1.5.5 becomes available as a direct download.
+Use the store that installed the app to check for updates. GitHub publication and Store certification are separate, so a store installation may remain on an earlier version after v1.6.2 becomes available as a direct download.
 
 ## Switching distribution channels
 

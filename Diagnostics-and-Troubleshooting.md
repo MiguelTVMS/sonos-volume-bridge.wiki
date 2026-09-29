@@ -1,6 +1,18 @@
 # Diagnostics and troubleshooting
 
-Start on the **Diagnostics** page. It shows the connection label, selected speaker, speaker volume, speaker input format when available, selected computer output, output volume, mute state, and speaker-search result.
+Start on the **Diagnostics** page. It shows the connection label, selected speaker, speaker volume, speaker input format when available, selected computer output, output volume, mute state, speaker-search result, and **Legacy app check**.
+
+## If Settings says Sonos Volume Bridge is still running
+
+The old app was detected, so Speaker Volume Bridge pauses synchronization, speaker writes, and scheduled Night Mode changes. Closing the old Settings window is not enough: choose **Quit** from the old app's menu bar or system tray, then select **Check again** in the warning. Automatic checks also run every five seconds and when Settings gains focus.
+
+The pause clears after a successful check confirms the old app has exited. Saved preferences are retained, queued volume changes are not replayed, and synchronization that was explicitly stopped stays stopped. See [[Upgrading|Upgrading]] for platform-specific installation steps.
+
+## If Legacy app check says Check unavailable
+
+The operating system did not provide enough process information. This does not prove the old app is present or absent. Without an earlier confirmed conflict, the status is neutral and no yellow warning appears. Quit the old app manually if you know it is running.
+
+After a confirmed conflict, **Unable to recheck the previously detected old app** means the warning and pause remain until a successful recheck confirms the old process has exited. Native notifications are optional; the Settings warning is available even when notifications are blocked.
 
 ## If the app says Disconnected
 
@@ -31,11 +43,11 @@ On Ubuntu, a missing `pactl` command or unavailable PulseAudio-compatible servic
 - Confirm that **Two-way synchronization** is enabled.
 - Confirm that the local output allows software volume changes.
 - Keep fallback checking enabled in case Sonos event callbacks are blocked.
-- **Two-way synchronization** also applies confirmed Sonos mute state to the computer in v1.5.5. **Synchronize mute** controls ordinary computer-to-Sonos mute commands.
+- **Two-way synchronization** also applies confirmed Sonos mute state to the computer in v1.6.2. **Synchronize mute** controls ordinary computer-to-Sonos mute commands.
 
 ## If volume keeps changing after an adjustment
 
-1. Check the installed version under **About**. Update older installations to v1.5.5, which fixes feedback from repeated audio callbacks.
+1. Check the installed version under **About**. Update older installations to v1.6.2, which includes the feedback fixes introduced in v1.5.5. If Settings shows an old-app warning, follow the steps above first.
 2. Confirm the selected computer output and review **Two-way synchronization**, **Volume feel**, and **Highest speaker volume**. A Sonos-confirmed computer-volume adjustment is expected in two-way mode.
 3. Retest with one volume controller at a time and note whether the movement follows a keyboard adjustment, a Sonos adjustment, or an output switch.
 4. If the problem persists, record the operating system, generic output type, mapping choice, synchronization direction, and reproduction steps for a support report. Keep raw diagnostics private.
@@ -72,6 +84,7 @@ Keep raw diagnostic evidence private until a maintainer provides an approved way
 
 ## If Night scheduling does not behave as expected
 
+- Resolve any old-app warning first. A confirmed conflict also pauses scheduled Night Mode changes.
 - Confirm the selected speaker supports Night Mode and is reachable.
 - Check **Enable schedule**, the saved grid, and the computer's time zone. Draft grid changes need **Save schedule**.
 - Keep the app running. After startup, wake, or recovery, only the current expected state is applied.

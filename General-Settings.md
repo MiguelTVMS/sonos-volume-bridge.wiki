@@ -8,6 +8,8 @@ Ordinary settings saves do not require login-item registration. The operating sy
 
 Turn this on after the selected speaker and audio output work reliably. On Windows, uninstalling the application removes its startup entry unless the installer is performing an in-place update.
 
+After upgrading from Sonos Volume Bridge, check this preference. On macOS, replacing the differently named app bundle can require checking the login item. On Ubuntu, remove any manually created duplicate startup entry for the old app. See [[Upgrading|Upgrading]].
+
 ## Keep checking if updates are missed
 
 Keeps a conservative polling recovery path available when normal Sonos event notifications are unavailable or stale. This setting is enabled by default.

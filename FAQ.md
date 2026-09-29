@@ -1,5 +1,21 @@
 # Frequently asked questions
 
+## Is Speaker Volume Bridge the same app as Sonos Volume Bridge?
+
+Yes. The app has a new name, icon, and executable, while retaining the existing Store products and saved settings for updates within the same distribution. Quit the old app before updating and follow [[Upgrading|Upgrading]]. Switching between macOS direct-download and Store editions still requires configuring settings again.
+
+## Does the new name mean other speaker brands are supported?
+
+No. Sonos is the only supported speaker integration in v1.6.2. The project is independently developed and is not affiliated with or endorsed by Sonos.
+
+## Why did synchronization pause after the rename?
+
+The renamed app pauses synchronization and scheduled speaker changes when it detects the old app running. Quit **Sonos Volume Bridge** from its menu bar or system tray, then choose **Check again**. A **Check unavailable** status by itself is not a confirmed conflict. See [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]].
+
+## Why do some downloads and settings still use the old name?
+
+Release assets with the former filename are compatibility copies of the renamed downloads. Some internal identifiers and settings locations intentionally remain stable so upgrades preserve preferences. Prefer the `speaker-volume-bridge-*` files for new downloads and keep existing application data.
+
 ## Does the app send my computer audio to Sonos?
 
 No. It synchronizes volume and optional mute state. It does not capture, stream, redirect, or modify audio.
@@ -20,9 +36,9 @@ It controls one selected Sonos device. For a group, create the group in the Sono
 
 Two-way synchronization is enabled by default. On the first confirmed connection, Sonos state is applied to the computer. Disable two-way synchronization to make the direction computer to Sonos only.
 
-## Does v1.5.5 fix volume feedback?
+## Does v1.6.2 include the volume feedback fix?
 
-Yes. It fixes repeated and overlapping callbacks from the app's own audio writes being treated as new user changes on macOS and Ubuntu, and skips unchanged local volume and mute writes. The fix works automatically. If volume still moves unexpectedly, follow [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]].
+Yes. It includes the fixes introduced in v1.5.5 for repeated and overlapping callbacks from the app's own audio writes on macOS and Ubuntu, and skips unchanged local volume and mute writes. The fix works automatically. If volume still moves unexpectedly, follow [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]].
 
 ## Why is a Speaker control gray?
 
@@ -34,15 +50,15 @@ Polling fallback is a working recovery mode used when normal event delivery is u
 
 ## Why does Windows show SmartScreen?
 
-The v1.5.5 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
+The v1.6.2 direct-download Windows installer is not digitally signed. Install it only from the project's official full-release page.
 
 ## What does Ubuntu require?
 
-The v1.5.5 Ubuntu x64 (AMD64) and ARM64 packages require PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
+The v1.6.2 Ubuntu x64 (AMD64) and ARM64 packages require PulseAudio or PipeWire's PulseAudio compatibility service and the `pactl` command supplied by `pulseaudio-utils`. See the [[Ubuntu guide|Ubuntu]].
 
 ## Can I keep the computer source volume at 100%?
 
-Not as a separate mode in v1.5.5. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/74).
+Not as a separate mode in v1.6.2. The design question is tracked in [issue #74](https://github.com/MiguelTVMS/speaker-volume-bridge/issues/74).
 
 ## Can Night Mode turn on automatically?
 

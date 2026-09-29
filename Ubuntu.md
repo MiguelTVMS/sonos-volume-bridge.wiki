@@ -2,6 +2,10 @@
 
 Speaker Volume Bridge provides x64 (AMD64) and ARM64 Debian packages for 64-bit Ubuntu.
 
+## Upgrading from the old name
+
+Quit Sonos Volume Bridge before installing the renamed package. The `speaker-volume-bridge` package replaces `sonos-volume-bridge` and retains saved configuration. The old shell command remains a compatibility link to the new executable. Start **Speaker Volume Bridge** from the application menu and check your startup list for manually created duplicate entries. See [[Upgrading|Upgrading]].
+
 ## Requirements
 
 - PulseAudio or PipeWire with its PulseAudio compatibility service.
@@ -17,7 +21,7 @@ The Ubuntu adapter uses `pactl` to list output sinks, read and set volume, synch
 
 **Follow system output** follows the current default PulseAudio-compatible sink. A fixed output selection remembers the selected sink name and does not move when the system default changes.
 
-PulseAudio and PipeWire report changes through `pactl subscribe`. In v1.5.5, the bridge retains its own expected writes briefly across repeated and overlapping notifications so a Sonos-confirmed local change does not create a command loop. Unrelated changes continue to be handled immediately.
+PulseAudio and PipeWire report changes through `pactl subscribe`. In v1.6.2, the bridge retains its own expected writes briefly across repeated and overlapping notifications so a Sonos-confirmed local change does not create a command loop. Unrelated changes continue to be handled immediately.
 
 ## System tray behavior
 

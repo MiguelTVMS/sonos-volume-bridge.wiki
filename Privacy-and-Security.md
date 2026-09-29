@@ -22,11 +22,17 @@ Configuration and diagnostic logs are stored in the operating system's per-user 
 
 Resetting Settings returns the configuration to defaults. Uninstall behavior depends on the platform and distribution. See [[Updating and uninstalling|Updating-and-Uninstalling]].
 
+## Old-app detection
+
+The desktop app checks local process information to detect a running copy of the former Sonos Volume Bridge app and prevent conflicting controls. This check stays on the computer and does not upload a process list. It never terminates or uninstalls the old app automatically.
+
+A conflict notification uses existing operating-system permission; this check does not request notification permission. If inspection is unavailable, Diagnostics reports that uncertainty. See [[Upgrading|Upgrading]] for the warning and recovery behavior.
+
 ## Sharing diagnostics safely
 
 Treat exported diagnostics and logs as private until reviewed. Do not publish raw logs, IP or MAC addresses, device IDs, computer or speaker names, local paths, crash dumps, or screenshots containing those values in a GitHub issue.
 
-For the complete policy, read the v1.5.5 [Privacy Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/PRIVACY.md).
+For the complete policy, read the v1.6.2 [Privacy Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/PRIVACY.md).
 
 ## Network protections
 
@@ -42,4 +48,4 @@ The weekly Night schedule and notification preference are stored locally. Schedu
 
 The desktop app has no publisher analytics. The separate [project website](https://svb.miguel.ms/) offers consent preferences for optional website tracking; these are separate from app settings. See the [website privacy policy](https://svb.miguel.ms/privacy.html).
 
-For a suspected vulnerability, follow the [Security Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/SECURITY.md) and use private reporting rather than publishing details in an issue.
+For a suspected vulnerability, follow the [Security Policy](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/SECURITY.md) and use private reporting rather than publishing details in an issue.

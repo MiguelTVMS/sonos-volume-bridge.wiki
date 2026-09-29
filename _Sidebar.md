@@ -1,12 +1,13 @@
 # Speaker Volume Bridge
 
-**Docs: v1.5.5 GA**
+**Docs: v1.6.2 GA**
 
 ## User guide
 
 - [[Home]]
 - [[What changed|Whats-New]]
 - [[Installation]]
+- [[Upgrading from the old app|Upgrading]]
 - [[Ubuntu]]
 - [[Getting started|Getting-Started]]
 - [[Settings guide|Settings]]
@@ -34,5 +35,3 @@
 - [Latest full release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest)
 - [Source code](https://github.com/MiguelTVMS/speaker-volume-bridge)
 - [Issues](https://github.com/MiguelTVMS/speaker-volume-bridge/issues)
-
-- [[Upgrading|Upgrading]]

@@ -2,6 +2,8 @@
 
 Speaker Volume Bridge is designed to run in the background.
 
+If upgrading from Sonos Volume Bridge, choose **Quit** from the old app's tray or menu-bar menu before launching the renamed app. Closing its Settings window leaves it running and can trigger the [[old-app warning|Upgrading]].
+
 On Windows and Ubuntu it lives in the system tray. On macOS it lives in the menu bar and does not appear as a normal Dock application.
 
 ## Status at a glance

@@ -4,6 +4,8 @@ Open Settings from the Windows or Ubuntu system tray, or the macOS menu bar. The
 
 Most configuration changes save automatically after a short delay. Speaker sound controls are applied directly to the selected speaker. The Night schedule grid is saved explicitly with **Save schedule**; its enable switch and notification preference save immediately.
 
+If Settings shows **Sonos Volume Bridge is still running**, quit the old app and choose **Check again**. While that conflict is active, synchronization, speaker writes, and scheduled Night Mode changes pause. See [[Upgrading|Upgrading]] and [[Diagnostics|Diagnostics-and-Troubleshooting]] for the recheck states.
+
 ## Default configuration
 
 | Setting | Default | Purpose |

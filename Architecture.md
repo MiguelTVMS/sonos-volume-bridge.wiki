@@ -31,6 +31,16 @@ Changes to the volume-runtime configuration cancel the previous runtime generati
 
 Stale runtime generations cannot overwrite the state of a newer configuration.
 
+## Rebrand and old-app protection
+
+The desktop shell owns local process inspection and the old-app monitor. It checks before initial synchronization, every five seconds, when Settings gains focus, and on a manual recheck. Domain and synchronization crates remain independent of process and operating-system APIs.
+
+A confirmed old-app conflict drains active writes, cancels the runtime, and blocks audio synchronization, speaker writes, and scheduled Night Mode writes. Recovery uses the latest saved configuration, discards queued session work, and reconciles the current schedule without restarting explicitly stopped synchronization.
+
+Initial unavailable inspection is a neutral Diagnostics status. After a confirmed conflict, unavailable inspection retains the warning and pause until absence is confirmed. Native notifications occur at most once per conflict episode with existing permission.
+
+The product and executable names change while settings, startup, notification, and Store identities remain stable for upgrades. Windows migrates only the former default installation folder; Debian replaces the old package and supplies a compatibility command. See the [rebrand decision](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/docs/decisions/0018-rebrand-and-legacy-protection.md) and [[upgrade guide|Upgrading]].
+
 ## State and health layers
 
 - Domain synchronization state uses `Connecting`, `Synchronized`, `WaitingForSonosConfirmation`, and `Degraded`.
@@ -41,7 +51,7 @@ Application-originated local callbacks are suppressed so a Sonos-confirmed write
 
 macOS and Ubuntu retain up to 64 expected local states for 500 ms per write. Matching callbacks neither consume nor extend that protection, so repeated and overlapping callbacks remain suppressed. Nonmatching changes are forwarded immediately. macOS includes intermediate per-channel averages and a volume tolerance; Ubuntu matches exact normalized states. Windows uses native callback context identity.
 
-Without native origin metadata, a real change matching a recent expected value can be indistinguishable from an echo until expiry. Very late callbacks and device-specific quantization still need hardware investigation. See [the volume feedback decision](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/0017-volume-feedback-suppression.md).
+Without native origin metadata, a real change matching a recent expected value can be indistinguishable from an echo until expiry. Very late callbacks and device-specific quantization still need hardware investigation. See [the volume feedback decision](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/docs/decisions/0017-volume-feedback-suppression.md).
 
 ## Sonos protocol boundary
 
@@ -67,4 +77,4 @@ The domain owns weekly half-hour intervals and time-zone-aware boundary calculat
 
 One global schedule follows the selected speaker. The worker runs independently of local audio and volume fallback polling. Configuration changes and Night Mode commands share a write gate to prevent stale-selection writes. Wake, clock changes, and recovery reconcile current state without replaying missed boundaries. Schedule commands preserve the existing volume synchronization state machine.
 
-See the [Night Mode schedule decision](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.5.5/docs/decisions/0013-global-night-mode-schedule.md).
+See the [Night Mode schedule decision](https://github.com/MiguelTVMS/speaker-volume-bridge/blob/v1.6.2/docs/decisions/0013-global-night-mode-schedule.md).

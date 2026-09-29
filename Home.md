@@ -3,7 +3,9 @@
 Control a Sonos speaker with the volume controls you already use on your computer.
 
 > [!NOTE]
-> This wiki documents [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5), the current generally available release. The guide is checked against the released tag, including Night scheduling and the volume feedback fix.
+> This wiki documents [v1.6.2](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2), the current generally available release, including the app rebrand and Windows upgrade fix.
+
+**Formerly Sonos Volume Bridge.** This is the same app with a new name. Sonos remains the supported speaker family; the rename does not add other speaker integrations. Existing users should read [[Upgrading to Speaker Volume Bridge|Upgrading]] and quit the old app before installing the update.
 
 Speaker Volume Bridge is a small background utility for Windows, macOS, and Ubuntu. It keeps one selected Sonos speaker and one computer audio output in step. You can use keyboard volume keys, system controls, or supported audio-device controls instead of opening the Sonos app for every adjustment.
 
@@ -55,6 +57,7 @@ Development is hands-on tested primarily with a Sonos Ray. Other speaker and aud
 - [[Settings guide|Settings]]
 - [[Night schedule|Night-Schedule]]
 - [[What changed|Whats-New]]
+- [[Upgrading from the old app|Upgrading]]
 - [[Tray and menu bar|Tray-and-Menu-Bar]]
 - [[Diagnostics and troubleshooting|Diagnostics-and-Troubleshooting]]
 - [[Frequently asked questions|FAQ]]
@@ -66,7 +69,3 @@ For a problem that is not covered here, use the [GitHub issue tracker](https://g
 ## Independent project notice
 
 Speaker Volume Bridge is an independent, community-developed project. It is not affiliated with, sponsored by, endorsed by, or supported by Sonos. The project contains no Sonos source code. “Sonos” and related product names are trademarks of their respective owners and are used only to identify compatibility. Read the complete [[license and disclaimer|License-and-Disclaimer]].
-
-## Rebrand preview
-
-Formerly Sonos Volume Bridge. These changes are staged for the next release and are not yet published. Release-pinned links still describe the current public version. See [[Upgrading|Upgrading]] for the migration and old-app warning.

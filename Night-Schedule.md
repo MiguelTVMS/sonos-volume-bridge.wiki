@@ -1,8 +1,10 @@
 # Night schedule
 
-Included in the documented release, [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5).
+Included in the documented release, [v1.6.2](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2).
 
 Use **Night schedule** in Settings to turn Night Mode on automatically during selected weekly periods. It controls the same speaker feature labeled **Night sound** on the Speaker page.
+
+If the old Sonos Volume Bridge app is detected, scheduled speaker changes pause along with synchronization. Quit the old app and resolve the Settings warning before using schedule controls. The saved grid is retained, and recovery checks the current period. See [[Upgrading|Upgrading]].
 
 ## Set up quiet hours
 
@@ -30,7 +32,7 @@ For a period crossing midnight, select the late-evening cells on one day and the
 
 ## Saving and enabling are different
 
-**Save schedule** always applies the current saved block once: Night Mode on inside a selected block, off outside. This works even with recurring scheduling disabled and can be repeated without editing the grid.
+**Save schedule** applies the current saved block once when speaker control is available: Night Mode on inside a selected block, off outside. This works even with recurring scheduling disabled and can be repeated without editing the grid. An old-app conflict blocks speaker writes.
 
 **Enable schedule** saves immediately and starts recurring operation using the saved grid. The notification preference also saves immediately; neither replaces **Save schedule** for draft grid edits.
 

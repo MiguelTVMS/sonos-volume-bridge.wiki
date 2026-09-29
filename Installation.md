@@ -1,10 +1,14 @@
 # Installation
 
-This page covers the current generally available release, [v1.5.5](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.5.5).
+This page covers the current generally available release, [v1.6.2](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/tag/v1.6.2).
 
 Only install Speaker Volume Bridge from the [official latest release](https://github.com/MiguelTVMS/speaker-volume-bridge/releases/latest) or an official store listing.
 
 **Night schedule** is included in this release. Choose the download for your operating system and processor architecture.
+
+**Already using Sonos Volume Bridge?** Quit the old app before installing and follow [[Upgrading to Speaker Volume Bridge|Upgrading]]. Updating within the same distribution retains settings; the macOS bundle, Windows default installation folder, and Ubuntu package have platform-specific migration steps.
+
+Use the `speaker-volume-bridge-*` downloads below. The release also includes identical copies named `sonos-volume-bridge-*` to keep older download links working.
 
 ## Windows direct download
 
@@ -17,9 +21,11 @@ The direct-download Windows installer is not digitally signed. Windows SmartScre
 
 The normal graphical installer creates a Start menu shortcut and does not create a desktop shortcut. Installing a newer full release performs an in-place update and preserves application settings.
 
+In v1.6.2, an existing installation in the old default folder is moved to **Speaker Volume Bridge**, while a custom location stays unchanged. If a folder move is blocked, follow the [[upgrade guide|Upgrading]] before retrying.
+
 ## Microsoft Store on Windows
 
-Stable Windows releases are available from the [Microsoft Store](https://apps.microsoft.com/detail/9N7JKGXCMST0?hl=en-us&gl=PT&ocid=pdpshare). Store availability may lag behind GitHub while Microsoft processes a release.
+Use the existing [Microsoft Store listing](https://apps.microsoft.com/detail/9N7JKGXCMST0?hl=en-us&gl=PT&ocid=pdpshare) for the Store edition. The rebrand retains the same Store product. The displayed name and available version may lag behind GitHub while Microsoft processes a release.
 
 Use one Windows distribution consistently when possible. If you switch distribution channels, confirm your settings after the new installation starts.
 
@@ -30,6 +36,8 @@ Use one Windows distribution consistently when possible. If you switch distribut
 3. Open the disk image.
 4. Drag **Speaker Volume Bridge.app** onto **Applications**.
 5. Eject the disk image and launch the app from Applications.
+
+If **Sonos Volume Bridge.app** is already installed, quit it and remove that old bundle while retaining application data. Dragging in the differently named app does not automatically replace the old bundle. Check **Start at login** after upgrading.
 
 The direct-download macOS app is signed with Developer ID and notarized by Apple. macOS 13 or later is required.
 
